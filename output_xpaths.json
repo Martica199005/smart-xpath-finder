@@ -1,0 +1,3584 @@
+[
+  {
+    "category": "Button",
+    "tag": "button",
+    "xpath": "/html/body/div[1]/div[1]/button[1]",
+    "description": "text=\"Site-ul nostru este accesibil și persoanelor cu deficiențe de vedere și de auz. \""
+  },
+  {
+    "category": "Button",
+    "tag": "button",
+    "xpath": "//*[@id=\"buttonClose\"]",
+    "description": "id=buttonClose, text=\"Ascundeți acest mesaj\""
+  },
+  {
+    "category": "Button",
+    "tag": "button",
+    "xpath": "//button[normalize-space()=\"Reîncărcați pagina?\"]",
+    "description": "text=\"Reîncărcați pagina?\""
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Descoperă\"]",
+    "description": "text=\"Descoperă\", href=/c/MASTER?cmp=1PLUS1"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[6]/header/div[1]/a",
+    "description": "href=/"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[6]/header/div[1]/a/div/picture/source/img",
+    "description": "(no attributes)"
+  },
+  {
+    "category": "Label",
+    "tag": "label",
+    "xpath": "//label[normalize-space()=\"Căutați un produs\"]",
+    "description": "text=\"Căutați un produs\""
+  },
+  {
+    "category": "Search Input",
+    "tag": "input",
+    "xpath": "//*[@id=\"mainHeaderSearchInput\"]",
+    "description": "type=search, id=mainHeaderSearchInput, name=q, label=\"Căutați un produs\""
+  },
+  {
+    "category": "Button",
+    "tag": "button",
+    "xpath": "/html/body/div[1]/div[6]/header/div[2]/form/div/span/div/button",
+    "description": "(no attributes)"
+  },
+  {
+    "category": "Button",
+    "tag": "button",
+    "xpath": "//button[normalize-space()=\"Căutați\"]",
+    "description": "type=submit, text=\"Căutați\""
+  },
+  {
+    "category": "Button",
+    "tag": "button",
+    "xpath": "//button[normalize-space()=\"Ștergeți\"]",
+    "description": "type=button, text=\"Ștergeți\""
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[@aria-label=\"Magazine\"]",
+    "description": "label=\"Magazine\", text=\"Magazine\", href=/magazine/SL"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[@aria-label=\"Log in\"]",
+    "description": "label=\"Log in\", href=/login"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[@aria-label=\"Notification message\"]",
+    "description": "label=\"Notification message\", text=\"Conectați-vă sau înregistrați-vă\", href=/login"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[@aria-label=\"Coșul meu\"]",
+    "description": "label=\"Coșul meu\", text=\"0\", href=/cart"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[7]/nav/ul/li[1]/a",
+    "description": "text=\"TEN\", href=/ten/c/10000"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"CURĂȚARE & DEMACHIERE\"]",
+    "description": "text=\"CURĂȚARE & DEMACHIERE\", href=/ten/produse-de-demachiere/c/16000"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Gel de curățare\"]",
+    "description": "text=\"Gel de curățare\", href=/ten/produse-de-demachiere/gel-de-curatare/c/16300"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Apă micelară\"]",
+    "description": "text=\"Apă micelară\", href=/ten/produse-de-demachiere/apa-micelara/c/16100"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Lapte demachiant & servețele demachiante\"]",
+    "description": "text=\"Lapte demachiant & servețele demachiante\", href=/ten/produse-de-demachiere/lapte-demachiant-et-servetele-dem"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Demachiant pentru ochi\"]",
+    "description": "text=\"Demachiant pentru ochi\", href=/ten/produse-de-demachiere/demachiant-pentru-ochi/c/16600"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Exfoliant ten\"]",
+    "description": "text=\"Exfoliant ten\", href=/ten/tipul-de-ingrijire/exfoliant-ten/c/11250"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[7]/nav/ul/li[1]/div/div/ul/li[1]/div/ul/li[6]/a",
+    "description": "text=\"VIZUALIZAȚI TOT\", href=/ten/produse-de-demachiere/c/16000"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"ÎNGRIJIREA TENULUI\"]",
+    "description": "text=\"ÎNGRIJIREA TENULUI\", href=/ten/tipul-de-ingrijire/c/11000"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Îngrijire zi\"]",
+    "description": "text=\"Îngrijire zi\", href=/ten/tipul-de-ingrijire/ingrijire-zi/c/11300"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Îngrijire noapte\"]",
+    "description": "text=\"Îngrijire noapte\", href=/ten/tipul-de-ingrijire/ingrijire-noapte/c/11400"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Ser\"]",
+    "description": "text=\"Ser\", href=/ten/tipul-de-ingrijire/seruri-si-tratament/c/11500"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Îngrijire contur ochi\"]",
+    "description": "text=\"Îngrijire contur ochi\", href=/ten/tipul-de-ingrijire/ingrijirea-ochilor/c/11600"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Măști faciale\"]",
+    "description": "text=\"Măști faciale\", href=/ten/tipul-de-ingrijire/masti-faciale/c/11200"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[7]/nav/ul/li[1]/div/div/ul/li[2]/div/ul/li[6]/a",
+    "description": "text=\"Protecție solară\", href=/ten/tipul-de-ingrijire/protectie-solara/c/11900"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Îngrijire pentru bărbați\"]",
+    "description": "text=\"Îngrijire pentru bărbați\", href=/ten/cosmetice-pentru-barbati/ingrijire-pentru-barbati/c/151"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[7]/nav/ul/li[1]/div/div/ul/li[2]/div/ul/li[8]/a",
+    "description": "text=\"Balsam de buze\", href=/machiaj/buze/balsam-de-buze/c/22400"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[7]/nav/ul/li[1]/div/div/ul/li[2]/div/ul/li[9]/a",
+    "description": "text=\"VIZUALIZAȚI TOT\", href=/ten/tipul-de-ingrijire/c/11000"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"TIP DE TEN\"]",
+    "description": "text=\"TIP DE TEN\", href=/ten/ingrijirea-tenului/c/13000"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Ten matur\"]",
+    "description": "text=\"Ten matur\", href=/ten/ingrijirea-tenului/ten-matur/c/13800"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Ten sensibil\"]",
+    "description": "text=\"Ten sensibil\", href=/ten/ingrijirea-tenului/ten-sensibil/c/13500"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Normal spre mixt\"]",
+    "description": "text=\"Normal spre mixt\", href=/ten/ingrijirea-tenului/ten-normal-spre-mixt/c/13300"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Ten gras\"]",
+    "description": "text=\"Ten gras\", href=/ten/ingrijirea-tenului/ten-gras/c/13100"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Ten cu tendințe acneice\"]",
+    "description": "text=\"Ten cu tendințe acneice\", href=/ten/ingrijirea-tenului/ten-acneic/c/13200"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Ten uscat\"]",
+    "description": "text=\"Ten uscat\", href=/ten/ingrijirea-tenului/piele-uscata-spre-foarte-uscata/c/13"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Toate tipurile de ten\"]",
+    "description": "text=\"Toate tipurile de ten\", href=/ten/ingrijirea-tenului/toate-tipurile-de-ten/c/13700"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[7]/nav/ul/li[1]/div/div/ul/li[3]/div/ul/li[8]/a",
+    "description": "text=\"VIZUALIZAȚI TOT\", href=/ten/ingrijirea-tenului/c/13000"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"ÎMPOTRIVA ÎMBĂTRÂNIRII\"]",
+    "description": "text=\"ÎMPOTRIVA ÎMBĂTRÂNIRII\", href=/ten/anti-ridur/c/12000"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Reducerea ridurilor & fermitate\"]",
+    "description": "text=\"Reducerea ridurilor & fermitate\", href=/ten/anti-ridur/reducerea-ridurilor-et-fermitate/c/12500"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Nutriție intensă\"]",
+    "description": "text=\"Nutriție intensă\", href=/ten/anti-ridur/nutritie-intensa/c/12900"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Detoxifiere & protecție anti-poluare\"]",
+    "description": "text=\"Detoxifiere & protecție anti-poluare\", href=/ten/anti-ridur/detoxifiere-et-protectie-anti-poluare/c/1270"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[7]/nav/ul/li[1]/div/div/ul/li[4]/div/ul/li[4]/a",
+    "description": "text=\"VIZUALIZAȚI TOT\", href=/ten/anti-ridur/c/12000"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Inovație Anti-Âge\"]",
+    "description": "text=\"Inovație Anti-Âge\", href=/antiage-global4"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[7]/nav/ul/li[1]/div/div/aside/section/a/div/picture/img",
+    "description": "src=https://medias.yves-rocher.ro/medias/PECO-MENU-KICKER-AAG-C2"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"GLOW ENERGIE\"]",
+    "description": "text=\"GLOW ENERGIE\", href=/glow-energie"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[7]/nav/ul/li[1]/div/div/aside/ul/li[2]/a",
+    "description": "text=\"NOUTĂȚI\", href=/descopera-noutatile/c/novelties"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[7]/nav/ul/li[1]/div/div/aside/ul/li[3]/a",
+    "description": "text=\"SETURI\", href=/ten/kituri-de-ingrijire-a-fetei/c/10000-kits"
+  },
+  {
+    "category": "ARIA:Button",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"ÎNGRIJIREA PĂRULUI\"]",
+    "description": "text=\"ÎNGRIJIREA PĂRULUI\", href=/ingrijirea-parului/c/50000, role=button"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[7]/nav/ul/li[2]/div/div/ul/li[1]/div/a",
+    "description": "text=\"Șampon\", href=/ingrijirea-parului/tipul-de-produs/c/51000"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[7]/nav/ul/li[2]/div/div/ul/li[1]/div/ul/li[1]/a",
+    "description": "text=\"Șampon\", href=/ingrijirea-parului/tipul-de-produs/sampon/c/51100"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Șampon solid\"]",
+    "description": "text=\"Șampon solid\", href=/ingrijirea-parului/tipul-de-produs/sampon-solid/c/51700"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[7]/nav/ul/li[2]/div/div/ul/li[1]/div/ul/li[3]/a",
+    "description": "text=\"VIZUALIZAȚI TOT\", href=/ingrijirea-parului/tipul-de-produs/c/51000"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[7]/nav/ul/li[2]/div/div/ul/li[2]/div/a",
+    "description": "text=\"Balsam\", href=/ingrijirea-parului/tipul-de-produs/balsam/c/51200"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[7]/nav/ul/li[2]/div/div/ul/li[2]/div/ul/li[1]/a",
+    "description": "text=\"Balsam\", href=/ingrijirea-parului/tipul-de-produs/balsam/c/51200"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[7]/nav/ul/li[2]/div/div/ul/li[2]/div/ul/li[2]/a",
+    "description": "text=\"VIZUALIZAȚI TOT\", href=/ingrijirea-parului/tipul-de-produs/balsam/c/51200"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"REZULTAT COSMETIC\"]",
+    "description": "text=\"REZULTAT COSMETIC\", href=/ingrijirea-parului/rezultat-cosmetic/c/52000"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Măști de păr\"]",
+    "description": "text=\"Măști de păr\", href=/ingrijirea-parului/tipul-de-produs/masca-si-fluid/c/51300"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Tratament și ser\"]",
+    "description": "text=\"Tratament și ser\", href=/ingrijirea-parului/tipul-de-produs/tratament/c/51500"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[7]/nav/ul/li[2]/div/div/ul/li[3]/div/ul/li[3]/a",
+    "description": "text=\"Spray parfumat\", href=/corp-si-baie/baie-si-dus/spray-parfumat/c/43900"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[7]/nav/ul/li[2]/div/div/ul/li[3]/div/ul/li[4]/a",
+    "description": "text=\"VIZUALIZAȚI TOT\", href=/ingrijirea-parului/rezultat-cosmetic/c/52000"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"TIP DE PĂR\"]",
+    "description": "text=\"TIP DE PĂR\", href=/ingrijirea-parului/tip-de-par/c/53000"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Păr uscat\"]",
+    "description": "text=\"Păr uscat\", href=/ingrijirea-parului/tip-de-par/par-uscat/c/53300"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Păr deteriorat\"]",
+    "description": "text=\"Păr deteriorat\", href=/ingrijirea-parului/tip-de-par/par-deteriorat/c/53500"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Păr vopsit\"]",
+    "description": "text=\"Păr vopsit\", href=/ingrijirea-parului/tip-de-par/par-vopsit/c/53600"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Pentru volum mai mare\"]",
+    "description": "text=\"Pentru volum mai mare\", href=/ingrijirea-parului/rezultat-cosmetic/par-cu-volum/c/52500"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Păr gras\"]",
+    "description": "text=\"Păr gras\", href=/ingrijirea-parului/tip-de-par/par-gras/c/53400"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Păr normal\"]",
+    "description": "text=\"Păr normal\", href=/ingrijirea-parului/tip-de-par/par-normal/c/53100"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Păr creț\"]",
+    "description": "text=\"Păr creț\", href=/ingrijirea-parului/tip-de-par/par-cret/c/53700"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[7]/nav/ul/li[2]/div/div/ul/li[4]/div/ul/li[8]/a",
+    "description": "text=\"VIZUALIZAȚI TOT\", href=/ingrijirea-parului/tip-de-par/c/53000"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[7]/nav/ul/li[2]/div/div/aside/section/a",
+    "description": "text=\"NOUTĂȚI\", href=/descopera-noutatile/c/novelties"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[7]/nav/ul/li[2]/div/div/aside/section/a/div/picture/img",
+    "description": "src=https://medias.yves-rocher.ro/medias/YR-PECO-0204-C4-MENU-KI"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[7]/nav/ul/li[2]/div/div/aside/ul/li/a",
+    "description": "text=\"SETURI\", href=/ingrijirea-parului/seturi-pentru-par/c/50000-kits"
+  },
+  {
+    "category": "ARIA:Button",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"CORP & BAIE\"]",
+    "description": "text=\"CORP & BAIE\", href=/corp-si-baie/c/40000, role=button"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"ÎNGRIJIRE ESENȚIALĂ\"]",
+    "description": "text=\"ÎNGRIJIRE ESENȚIALĂ\", href=/corp-si-baie/baie-si-dus/c/43000"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Geluri de duș\"]",
+    "description": "text=\"Geluri de duș\", href=/corp-si-baie/baie-si-dus/gel-de-dus-si-ulei-de-dus/c/43100"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Rezerve geluri de duș\"]",
+    "description": "text=\"Rezerve geluri de duș\", href=/corp-si-baie/baie-si-dus/rezerve-geluri-de-dus/c/43150"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Exfoliant de corp\"]",
+    "description": "text=\"Exfoliant de corp\", href=/corp-si-baie/baie-si-dus/exfoliant-de-corp/c/43700"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Săpun\"]",
+    "description": "text=\"Săpun\", href=/corp-si-baie/baie-si-dus/sapunuri-lichide-pentru-maini-si-s"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[7]/nav/ul/li[3]/div/div/ul/li[1]/div/ul/li[5]/a",
+    "description": "text=\"VIZUALIZAȚI TOT\", href=/corp-si-baie/baie-si-dus/c/43000"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"PRODUSE SOLARE\"]",
+    "description": "text=\"PRODUSE SOLARE\", href=/corp-si-baie/produse-solare/c/44000"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Îngrijire după plajă\"]",
+    "description": "text=\"Îngrijire după plajă\", href=/corp-si-baie/produse-solare/ingrijire-dupa-plaja/c/44200"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[7]/nav/ul/li[3]/div/div/ul/li[2]/div/ul/li[2]/a",
+    "description": "text=\"Protecție solară\", href=/corp-si-baie/produse-solare/protectie-solara/c/44100"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Autobronzante\"]",
+    "description": "text=\"Autobronzante\", href=/corp-si-baie/produse-solare/autobronzante/c/44400"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Monoï\"]",
+    "description": "text=\"Monoï\", href=/monoi/c/2B"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[7]/nav/ul/li[3]/div/div/ul/li[2]/div/ul/li[5]/a",
+    "description": "text=\"VIZUALIZAȚI TOT\", href=/corp-si-baie/produse-solare/c/44000"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"ÎNGRIJIREA CORPULUI\"]",
+    "description": "text=\"ÎNGRIJIREA CORPULUI\", href=/corp-si-baie/ingrijire-corporala/c/41000"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Loțiune și uleiuri de corp\"]",
+    "description": "text=\"Loțiune și uleiuri de corp\", href=/corp-si-baie/ingrijire-corporala/lotiune-de-corp/c/41300"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Deodorante\"]",
+    "description": "text=\"Deodorante\", href=/corp-si-baie/baie-si-dus/deodorante/c/43400"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[7]/nav/ul/li[3]/div/div/ul/li[3]/div/ul/li[3]/a",
+    "description": "text=\"Spray parfumat\", href=/corp-si-baie/baie-si-dus/spray-parfumat/c/43900"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Îngrijirea mâinilor\"]",
+    "description": "text=\"Îngrijirea mâinilor\", href=/corp-si-baie/ingrijire-corporala/ingrijirea-mainilor/c/4150"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Îngrijirea picioarelor\"]",
+    "description": "text=\"Îngrijirea picioarelor\", href=/corp-si-baie/ingrijire-corporala/ingrijirea-picioarelor/c/4"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Produse anticelulitice\"]",
+    "description": "text=\"Produse anticelulitice\", href=/corp-si-baie/ingrijire-corporala/produse-anticelulitice/c/4"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[7]/nav/ul/li[3]/div/div/ul/li[3]/div/ul/li[7]/a",
+    "description": "text=\"VIZUALIZAȚI TOT\", href=/corp-si-baie/ingrijire-corporala/c/41000"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[7]/nav/ul/li[3]/div/div/aside/section/a",
+    "description": "text=\"NOUTĂȚI\", href=/descopera-noutatile/c/novelties"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[7]/nav/ul/li[3]/div/div/aside/section/a/div/picture/img",
+    "description": "src=https://medias.yves-rocher.ro/medias/PECO-MENU-KICKER-BODY-C"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[7]/nav/ul/li[3]/div/div/aside/ul/li/a",
+    "description": "text=\"SETURI\", href=/corp-si-baie/pachete-si-seturi/c/40000-kits"
+  },
+  {
+    "category": "ARIA:Button",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"MACHIAJ\"]",
+    "description": "text=\"MACHIAJ\", href=/machiaj/c/20000, role=button"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[7]/nav/ul/li[4]/div/div/ul/li[1]/div/a",
+    "description": "text=\"TEN\", href=/machiaj/ten/c/21000"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Fond de ten\"]",
+    "description": "text=\"Fond de ten\", href=/machiaj/ten/fond-de-ten/c/21100"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Anticearcăn și corector\"]",
+    "description": "text=\"Anticearcăn și corector\", href=/machiaj/ten/anticearcan-si-corector/c/21200"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Pudră\"]",
+    "description": "text=\"Pudră\", href=/machiaj/ten/pudra/c/21300"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Fard de obraz & iluminator\"]",
+    "description": "text=\"Fard de obraz & iluminator\", href=/machiaj/ten/fard-de-obraz-si-iluminator/c/21400"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Accesorii\"]",
+    "description": "text=\"Accesorii\", href=/machiaj/ten/accesorii/c/21700"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[7]/nav/ul/li[4]/div/div/ul/li[1]/div/ul/li[6]/a",
+    "description": "text=\"VIZUALIZAȚI TOT\", href=/machiaj/ten/c/21000"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"OCHI\"]",
+    "description": "text=\"OCHI\", href=/machiaj/ochi/c/23000"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Mascara\"]",
+    "description": "text=\"Mascara\", href=/machiaj/ochi/rimel/c/23100"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Creion de ochi și tuș\"]",
+    "description": "text=\"Creion de ochi și tuș\", href=/machiaj/ochi/tus-et-creion-de-ochi/c/23800"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Produse pentru sprâncene\"]",
+    "description": "text=\"Produse pentru sprâncene\", href=/machiaj/ochi/produse-pentru-sprancene/c/23500"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Fard de pleoape\"]",
+    "description": "text=\"Fard de pleoape\", href=/machiaj/ochi/fard-de-pleoape/c/23300"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Accesorii pentru ochi\"]",
+    "description": "text=\"Accesorii pentru ochi\", href=/machiaj/ochi/accesorii-pentru-ochi/c/23700"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[7]/nav/ul/li[4]/div/div/ul/li[2]/div/ul/li[6]/a",
+    "description": "text=\"VIZUALIZAȚI TOT\", href=/machiaj/ochi/c/23000"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"BUZE\"]",
+    "description": "text=\"BUZE\", href=/machiaj/buze/c/22000"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Luciu de buze\"]",
+    "description": "text=\"Luciu de buze\", href=/machiaj/buze/luciu-de-buze/c/22200"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Ruj\"]",
+    "description": "text=\"Ruj\", href=/machiaj/buze/ruj/c/22100"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[7]/nav/ul/li[4]/div/div/ul/li[3]/div/ul/li[3]/a",
+    "description": "text=\"Balsam de buze\", href=/machiaj/buze/balsam-de-buze/c/22400"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Creion de buze\"]",
+    "description": "text=\"Creion de buze\", href=/machiaj/buze/creion-de-buze/c/22300"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[7]/nav/ul/li[4]/div/div/ul/li[3]/div/ul/li[5]/a",
+    "description": "text=\"VIZUALIZAȚI TOT\", href=/machiaj/buze/c/22000"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"UNGHII\"]",
+    "description": "text=\"UNGHII\", href=/machiaj/unghii/c/24000"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Lac de unghii\"]",
+    "description": "text=\"Lac de unghii\", href=/machiaj/unghii/lac-de-unghii/c/24100"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Îngrijirea unghiilor\"]",
+    "description": "text=\"Îngrijirea unghiilor\", href=/machiaj/unghii/ingrijirea-unghiilor/c/24400"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[7]/nav/ul/li[4]/div/div/ul/li[4]/div/ul/li[3]/a",
+    "description": "text=\"VIZUALIZAȚI TOT\", href=/machiaj/unghii/c/24000"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[7]/nav/ul/li[4]/div/div/aside/section/a",
+    "description": "text=\"NOUTĂȚI\", href=/descopera-noutatile/c/novelties"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[7]/nav/ul/li[4]/div/div/aside/section/a/div/picture/img",
+    "description": "src=https://medias.yves-rocher.ro/medias/YR-PECO-20000-mascara-m"
+  },
+  {
+    "category": "ARIA:Button",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"PARFUM\"]",
+    "description": "text=\"PARFUM\", href=/parfum/c/30000, role=button"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"PARFUMURI FEMININE\"]",
+    "description": "text=\"PARFUMURI FEMININE\", href=/parfum/parfum-de-dama/c/31000"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[7]/nav/ul/li[5]/div/div/ul/li[1]/div/ul/li[1]/a",
+    "description": "text=\"Apă de toaletă\", href=/parfum/parfum-de-dama/apa-de-toaleta/c/31200"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Apă de parfum\"]",
+    "description": "text=\"Apă de parfum\", href=/parfum/parfum-de-dama/apa-de-parfum/c/31100"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Geluri de duș parfumate și loțiuni pentru corp\"]",
+    "description": "text=\"Geluri de duș parfumate și loțiuni pentru corp\", href=/parfum/parfum-de-dama/geluri-de-dus-parfumate-si-lotiuni-pe"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[7]/nav/ul/li[5]/div/div/ul/li[1]/div/ul/li[4]/a",
+    "description": "text=\"Spray parfumat\", href=/corp-si-baie/baie-si-dus/spray-parfumat/c/43900"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[7]/nav/ul/li[5]/div/div/ul/li[1]/div/ul/li[5]/a",
+    "description": "text=\"VIZUALIZAȚI TOT\", href=/parfum/parfum-de-dama/c/31000"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"GAME DE PARFUM\"]",
+    "description": "text=\"GAME DE PARFUM\", href=/parfum/linii-de-parfum/c/32000"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Comme une Evidence\"]",
+    "description": "text=\"Comme une Evidence\", href=/comme-une-evidence/c/7L"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Essences Botaniques\"]",
+    "description": "text=\"Essences Botaniques\", href=/essences-botaniques/c/EB"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Pleines Nature Eau de Parfum\"]",
+    "description": "text=\"Pleines Nature Eau de Parfum\", href=/pleines-natures/c/PN"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"La Collection Eau Fraîche\"]",
+    "description": "text=\"La Collection Eau Fraîche\", href=/la-collection-eaux-fraiches/c/EF"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Granit Bleu\"]",
+    "description": "text=\"Granit Bleu\", href=/granit-bleu/c/GB"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Bois de Sauge\"]",
+    "description": "text=\"Bois de Sauge\", href=/bois-de-sauge/c/BS"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Hoggar\"]",
+    "description": "text=\"Hoggar\", href=/hoggar/c/16"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Ambre Noir\"]",
+    "description": "text=\"Ambre Noir\", href=/ambre-noir/c/MF"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Cuir Vetiver\"]",
+    "description": "text=\"Cuir Vetiver\", href=/cuir-vetiver/c/PP"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[7]/nav/ul/li[5]/div/div/ul/li[2]/div/ul/li[10]/a",
+    "description": "text=\"VIZUALIZAȚI TOT\", href=/parfum/linii-de-parfum/c/32000"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"PARFUMURI MASCULINE\"]",
+    "description": "text=\"PARFUMURI MASCULINE\", href=/parfum/parfumuri-masculine/c/34000"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Gel de duș parfumat pentru bărbați\"]",
+    "description": "text=\"Gel de duș parfumat pentru bărbați\", href=/parfum/parfumuri-masculine/geluri-de-dus-parfumate-pentru-b"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[7]/nav/ul/li[5]/div/div/ul/li[3]/div/ul/li[2]/a",
+    "description": "text=\"Apă de toaletă\", href=/parfum/parfumuri-masculine/apa-de-toaleta/c/34200"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[7]/nav/ul/li[5]/div/div/ul/li[3]/div/ul/li[3]/a",
+    "description": "text=\"VIZUALIZAȚI TOT\", href=/parfum/parfumuri-masculine/c/34000"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[7]/nav/ul/li[5]/div/div/aside/section/a",
+    "description": "text=\"NOUTĂȚI\", href=/descopera-noutatile/c/novelties"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[7]/nav/ul/li[5]/div/div/aside/section/a/div/picture/img",
+    "description": "src=https://medias.yves-rocher.ro/medias/PECO-MENU-KICKER-PARFUM"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[7]/nav/ul/li[5]/div/div/aside/ul/li/a",
+    "description": "text=\"SETURI\", href=/parfum/seturi/c/30000-kits"
+  },
+  {
+    "category": "ARIA:Button",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"IDEI DE CADOURI\"]",
+    "description": "text=\"IDEI DE CADOURI\", href=/idei-de-cadouri/c/60000, role=button"
+  },
+  {
+    "category": "ARIA:Button",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"OUTLET\"]",
+    "description": "text=\"OUTLET\", href=/outlet/c/outlet, role=button"
+  },
+  {
+    "category": "ARIA:Button",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Yves Rocher\"]",
+    "description": "text=\"Yves Rocher\", href=/cine_suntem, role=button"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Cine suntem?\"]",
+    "description": "text=\"Cine suntem?\", href=/cine_suntem"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[7]/nav/ul/li[8]/div/div/div/ul/li[1]/a/section/div/div/picture/source/img",
+    "description": "(no attributes)"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[7]/nav/ul/li[8]/div/div/div/ul/li[2]/a",
+    "description": "text=\"Angajamentele noastreli.header_extralarge_imglink section.header_imglink p:empty\", href=/angajamentele_noastre"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[7]/nav/ul/li[8]/div/div/div/ul/li[2]/a/section/div/div/picture/source/img",
+    "description": "(no attributes)"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[7]/nav/ul/li[8]/div/div/div/ul/li[3]/a",
+    "description": "text=\"Expertiza  noastră botanicăli.header_extralarge_imglink section.header_imglink p\", href=/expertiza-noastra-botanica"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[7]/nav/ul/li[8]/div/div/div/ul/li[3]/a/section/div/div/picture/source/img",
+    "description": "(no attributes)"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[7]/nav/ul/li[8]/div/div/div/ul/li[4]/a",
+    "description": "text=\"Certificări și parteneriate\", href=/certificrile_i_parteneriatele_noastre"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[7]/nav/ul/li[8]/div/div/div/ul/li[4]/a/section/div/div/picture/source/img",
+    "description": "(no attributes)"
+  },
+  {
+    "category": "ARIA:Button",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"OFERTE\"]",
+    "description": "text=\"OFERTE\", href=/boutique, role=button"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"OFERTELE LUNII\"]",
+    "description": "text=\"OFERTELE LUNII\", href=/boutique"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[7]/nav/ul/li[9]/div/div/div/ul/li[1]/a/section/div/div/picture/source/img",
+    "description": "(no attributes)"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"CONTUR OCHI OFERIT\"]",
+    "description": "text=\"CONTUR OCHI OFERIT\", href=/surpriza-ta/c/eye-cream-for-free"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[7]/nav/ul/li[9]/div/div/div/ul/li[2]/a/section/div/div/picture/source/img",
+    "description": "(no attributes)"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"PARFUMURI PÂNĂ LA -30%\"]",
+    "description": "text=\"PARFUMURI PÂNĂ LA -30%\", href=/selectie-de-parfumuri/c/fragrances-2026"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[7]/nav/ul/li[9]/div/div/div/ul/li[3]/a/section/div/div/picture/source/img",
+    "description": "(no attributes)"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"GEL DUȘ LA 19,90 LEI\"]",
+    "description": "text=\"GEL DUȘ LA 19,90 LEI\", href=/gel-de-dus-bain-de-nature-200-ml/c/shower-gels-special-pric"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[7]/nav/ul/li[9]/div/div/div/ul/li[4]/a/section/div/div/picture/source/img",
+    "description": "(no attributes)"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[12]/div/img",
+    "description": "src=/img/icons/btResa.png"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[13]/div[2]/div/div/div/div/div[1]/div/div/div/a",
+    "description": "label=\"outlet\", href=/outlet/c/outlet"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[13]/div[2]/div/div/div/div/div[1]/div/div/div/a/div/picture/source/img",
+    "description": "(no attributes)"
+  },
+  {
+    "category": "ARIA:Tabpanel",
+    "tag": "div",
+    "xpath": "//*[@id=\"slick-slide00\"]",
+    "description": "id=slick-slide00, label=\"PECO_C0226_PRV_1PLUS1_WEB_SLIDE\", role=tabpanel"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[13]/div[2]/div/div/div/div/div[2]/div/div/div/a",
+    "description": "label=\"MASTER?cmp=1PLUS1\", href=/c/MASTER?cmp=1PLUS1"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[13]/div[2]/div/div/div/div/div[2]/div/div/div/a/div/picture/img",
+    "description": "src=https://medias.yves-rocher.ro/medias/RO-YR2603-HPSLIDER-D-1P"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[13]/div[2]/div/div/div/div/div[3]/div/div/div/a",
+    "description": "label=\"eye cream for free\", href=/surpriza-ta/c/eye-cream-for-free"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[13]/div[2]/div/div/div/div/div[3]/div/div/div/a/div/picture/source/img",
+    "description": "(no attributes)"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[13]/div[2]/div/div/div/div/div[4]/div/div/div/a",
+    "description": "label=\"shower gels special price\", href=/gel-de-dus-bain-de-nature-200-ml/c/shower-gels-special-pric"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[13]/div[2]/div/div/div/div/div[4]/div/div/div/a/div/picture/source/img",
+    "description": "(no attributes)"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[13]/div[2]/div/div/div/div/div[5]/div/div/div/a",
+    "description": "label=\"boutique\", href=/boutique"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[13]/div[2]/div/div/div/div/div[5]/div/div/div/a/div/picture/source/img",
+    "description": "(no attributes)"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[13]/div[2]/div/div/div/div/div[6]/div/div/div/a",
+    "description": "label=\"outlet\", href=/outlet/c/outlet"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[13]/div[2]/div/div/div/div/div[6]/div/div/div/a/div/picture/source/img",
+    "description": "(no attributes)"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[13]/div[2]/div/div/div/div/div[7]/div/div/div/a",
+    "description": "label=\"MASTER?cmp=1PLUS1\", href=/c/MASTER?cmp=1PLUS1"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[13]/div[2]/div/div/div/div/div[7]/div/div/div/a/div/picture/img",
+    "description": "src=https://medias.yves-rocher.ro/medias/RO-YR2603-HPSLIDER-D-1P"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[13]/div[2]/div/div/div/div/div[8]/div/div/div/a",
+    "description": "label=\"eye cream for free\", href=/surpriza-ta/c/eye-cream-for-free"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[13]/div[2]/div/div/div/div/div[8]/div/div/div/a/div/picture/source/img",
+    "description": "(no attributes)"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[13]/div[2]/div/div/div/div/div[9]/div/div/div/a",
+    "description": "label=\"shower gels special price\", href=/gel-de-dus-bain-de-nature-200-ml/c/shower-gels-special-pric"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[13]/div[2]/div/div/div/div/div[9]/div/div/div/a/div/picture/source/img",
+    "description": "(no attributes)"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[13]/div[2]/div/div/div/div/div[10]/div/div/div/a",
+    "description": "label=\"boutique\", href=/boutique"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[13]/div[2]/div/div/div/div/div[10]/div/div/div/a/div/picture/source/img",
+    "description": "(no attributes)"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[13]/div[2]/div/div/div/div/div[11]/div/div/div/a",
+    "description": "label=\"outlet\", href=/outlet/c/outlet"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[13]/div[2]/div/div/div/div/div[11]/div/div/div/a/div/picture/source/img",
+    "description": "(no attributes)"
+  },
+  {
+    "category": "ARIA:Tab",
+    "tag": "button",
+    "xpath": "//*[@id=\"slick-slide-control00\"]",
+    "description": "type=button, id=slick-slide-control00, label=\"1 of 5\", text=\"1\", role=tab"
+  },
+  {
+    "category": "ARIA:Tab",
+    "tag": "button",
+    "xpath": "//*[@id=\"slick-slide-control01\"]",
+    "description": "type=button, id=slick-slide-control01, label=\"2 of 5\", text=\"2\", role=tab"
+  },
+  {
+    "category": "ARIA:Tab",
+    "tag": "button",
+    "xpath": "//*[@id=\"slick-slide-control02\"]",
+    "description": "type=button, id=slick-slide-control02, label=\"3 of 5\", text=\"3\", role=tab"
+  },
+  {
+    "category": "ARIA:Tab",
+    "tag": "button",
+    "xpath": "//*[@id=\"slick-slide-control03\"]",
+    "description": "type=button, id=slick-slide-control03, label=\"4 of 5\", text=\"4\", role=tab"
+  },
+  {
+    "category": "ARIA:Tab",
+    "tag": "button",
+    "xpath": "//*[@id=\"slick-slide-control04\"]",
+    "description": "type=button, id=slick-slide-control04, label=\"5 of 5\", text=\"5\", role=tab"
+  },
+  {
+    "category": "Section",
+    "tag": "section",
+    "xpath": "/html/body/div[1]/div[13]/div[3]/div/div[1]/section",
+    "description": "(no attributes)"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[13]/div[3]/div/div[1]/section/div/img",
+    "description": "src=https://medias.yves-rocher.ro/medias/PECO-2602-AAG-HP-produc"
+  },
+  {
+    "category": "Button",
+    "tag": "button",
+    "xpath": "//button[@aria-label=\"Previous\"]",
+    "description": "type=button, label=\"Previous\", text=\"Previous\""
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[13]/div[3]/div/div[2]/div/div/div/div/div/div/div/div[1]/div/div/article/div/div[1]/a/div[1]/div/div[1]/div/picture/img",
+    "description": "src=https://medias.yves-rocher.ro/medias/?context=bWFzdGVyfGltYW"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[13]/div[3]/div/div[2]/div/div/div/div/div/div/div/div[1]/div/div/article/div/div[1]/a/div[1]/div/div[2]/div/picture/img",
+    "description": "src=https://medias.yves-rocher.ro/medias/?context=bWFzdGVyfGltYW"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//*[@id=\"label_modal_0t8obkol7p\"]",
+    "description": "id=label_modal_0t8obkol7p"
+  },
+  {
+    "category": "ARIA:Dialog",
+    "tag": "dialog",
+    "xpath": "//*[@id=\"modal_id_wishlist_login_01990\"]",
+    "description": "id=modal_id_wishlist_login_01990, label=\"Este necesară autentificarea\", role=dialog"
+  },
+  {
+    "category": "Button",
+    "tag": "button",
+    "xpath": "/html/body/div[1]/div[13]/div[3]/div/div[2]/div/div/div/div/div/div/div/div[1]/div/div/article/div/div[1]/div/div/div/dialog/div/div/div[2]/div/formtransform/button",
+    "description": "text=\"Continuați\""
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Cremă iluminatoare pentru ochiTub15 ml\"]",
+    "description": "text=\"Cremă iluminatoare pentru ochiTub15 ml\", href=/ten/tipul-de-ingrijire/ingrijirea-ochilor/crema-iluminatoar"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[@aria-label=\"Nota pentru acest produs este 4\"]",
+    "description": "label=\"Nota pentru acest produs este 4\", text=\"Evaluarea pentru acest produs este 4\", href=/ten/tipul-de-ingrijire/ingrijirea-ochilor/crema-iluminatoar"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"(14)\"]",
+    "description": "text=\"(14)\", href=/ten/tipul-de-ingrijire/ingrijirea-ochilor/crema-iluminatoar"
+  },
+  {
+    "category": "Button",
+    "tag": "button",
+    "xpath": "//*[@id=\"label_modal_jvvv9iqf9r\"]",
+    "description": "type=submit, id=label_modal_jvvv9iqf9r, text=\"Adăugați în coș\""
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[13]/div[3]/div/div[2]/div/div/div/div/div/div/div/div[2]/div/div/article/div/div[1]/a/div[1]/div/div[1]/div/picture/img",
+    "description": "src=https://medias.yves-rocher.ro/medias/?context=bWFzdGVyfGltYW"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[13]/div[3]/div/div[2]/div/div/div/div/div/div/div/div[2]/div/div/article/div/div[1]/a/div[1]/div/div[2]/div/picture/img",
+    "description": "src=https://medias.yves-rocher.ro/medias/?context=bWFzdGVyfGltYW"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//*[@id=\"label_modal_id5o72m6fk\"]",
+    "description": "id=label_modal_id5o72m6fk"
+  },
+  {
+    "category": "ARIA:Dialog",
+    "tag": "dialog",
+    "xpath": "//*[@id=\"modal_id_wishlist_login_96869\"]",
+    "description": "id=modal_id_wishlist_login_96869, label=\"Este necesară autentificarea\", role=dialog"
+  },
+  {
+    "category": "Button",
+    "tag": "button",
+    "xpath": "/html/body/div[1]/div[13]/div[3]/div/div[2]/div/div/div/div/div/div/div/div[2]/div/div/article/div/div[1]/div/div/div/dialog/div/div/div[2]/div/formtransform/button",
+    "description": "text=\"Continuați\""
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[13]/div[3]/div/div[2]/div/div/div/div/div/div/div/div[2]/div/div/article/div/a",
+    "description": "text=\"Micro-ser pentru luminozitate absolutăFlacon-pompă30 ml\", href=/ten/tipul-de-ingrijire/seruri-si-tratament/micro-ser-pentru"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[13]/div[3]/div/div[2]/div/div/div/div/div/div/div/div[2]/div/div/article/div/div[2]/div[1]/div[1]/a[1]",
+    "description": "label=\"Nota pentru acest produs este 4,7\", text=\"Evaluarea pentru acest produs este 4,7\", href=/ten/tipul-de-ingrijire/seruri-si-tratament/micro-ser-pentru"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[13]/div[3]/div/div[2]/div/div/div/div/div/div/div/div[2]/div/div/article/div/div[2]/div[1]/div[1]/a[2]",
+    "description": "text=\"(245)\", href=/ten/tipul-de-ingrijire/seruri-si-tratament/micro-ser-pentru"
+  },
+  {
+    "category": "Button",
+    "tag": "button",
+    "xpath": "//*[@id=\"label_modal_hrehd29f3j\"]",
+    "description": "type=submit, id=label_modal_hrehd29f3j, text=\"Adăugați în coș\""
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[13]/div[3]/div/div[2]/div/div/div/div/div/div/div/div[3]/div/div/article/div/div[1]/a/div[1]/div/div[1]/div/picture/img",
+    "description": "src=https://medias.yves-rocher.ro/medias/?context=bWFzdGVyfGltYW"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[13]/div[3]/div/div[2]/div/div/div/div/div/div/div/div[3]/div/div/article/div/div[1]/a/div[1]/div/div[2]/div/picture/img",
+    "description": "src=https://medias.yves-rocher.ro/medias/?context=bWFzdGVyfGltYW"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//*[@id=\"label_modal_ihp9pce1vr\"]",
+    "description": "id=label_modal_ihp9pce1vr"
+  },
+  {
+    "category": "ARIA:Dialog",
+    "tag": "dialog",
+    "xpath": "//*[@id=\"modal_id_wishlist_login_99916\"]",
+    "description": "id=modal_id_wishlist_login_99916, label=\"Este necesară autentificarea\", role=dialog"
+  },
+  {
+    "category": "Button",
+    "tag": "button",
+    "xpath": "/html/body/div[1]/div[13]/div[3]/div/div[2]/div/div/div/div/div/div/div/div[3]/div/div/article/div/div[1]/div/div/div/dialog/div/div/div[2]/div/formtransform/button",
+    "description": "text=\"Continuați\""
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Cremă pentru regenerare celulară intensăCutie75 ml\"]",
+    "description": "text=\"Cremă pentru regenerare celulară intensăCutie75 ml\", href=/ten/tipul-de-ingrijire/ingrijire-zi/crema-pentru-regenerare"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[13]/div[3]/div/div[2]/div/div/div/div/div/div/div/div[3]/div/div/article/div/div[2]/div[1]/div[1]/a[1]",
+    "description": "label=\"Nota pentru acest produs este 4,7\", text=\"Evaluarea pentru acest produs este 4,7\", href=/ten/tipul-de-ingrijire/ingrijire-zi/crema-pentru-regenerare"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"(172)\"]",
+    "description": "text=\"(172)\", href=/ten/tipul-de-ingrijire/ingrijire-zi/crema-pentru-regenerare"
+  },
+  {
+    "category": "Button",
+    "tag": "button",
+    "xpath": "//*[@id=\"label_modal_ogkuikodmc\"]",
+    "description": "type=submit, id=label_modal_ogkuikodmc, text=\"Adăugați în coș\""
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[13]/div[3]/div/div[2]/div/div/div/div/div/div/div/div[4]/div/div/article/div/div[1]/a/div[1]/div/div[1]/div/picture/img",
+    "description": "src=https://medias.yves-rocher.ro/medias/?context=bWFzdGVyfGltYW"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[13]/div[3]/div/div[2]/div/div/div/div/div/div/div/div[4]/div/div/article/div/div[1]/a/div[1]/div/div[2]/div/picture/img",
+    "description": "src=https://medias.yves-rocher.ro/medias/?context=bWFzdGVyfGltYW"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//*[@id=\"label_modal_dmgj954ls1\"]",
+    "description": "id=label_modal_dmgj954ls1"
+  },
+  {
+    "category": "ARIA:Dialog",
+    "tag": "dialog",
+    "xpath": "//*[@id=\"modal_id_wishlist_login_97068\"]",
+    "description": "id=modal_id_wishlist_login_97068, label=\"Este necesară autentificarea\", role=dialog"
+  },
+  {
+    "category": "Button",
+    "tag": "button",
+    "xpath": "/html/body/div[1]/div[13]/div[3]/div/div[2]/div/div/div/div/div/div/div/div[4]/div/div/article/div/div[1]/div/div/div/dialog/div/div/div[2]/div/formtransform/button",
+    "description": "text=\"Continuați\""
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[13]/div[3]/div/div[2]/div/div/div/div/div/div/div/div[4]/div/div/article/div/a",
+    "description": "text=\"Cremă de zi pentru regenerarea celulară a tenuluiCutie50 ml\", href=/ten/tipul-de-ingrijire/ingrijire-zi/crema-de-zi-pentru-rege"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[13]/div[3]/div/div[2]/div/div/div/div/div/div/div/div[4]/div/div/article/div/div[2]/div[1]/div[1]/a[1]",
+    "description": "label=\"Nota pentru acest produs este 4,6\", text=\"Evaluarea pentru acest produs este 4,6\", href=/ten/tipul-de-ingrijire/ingrijire-zi/crema-de-zi-pentru-rege"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[13]/div[3]/div/div[2]/div/div/div/div/div/div/div/div[4]/div/div/article/div/div[2]/div[1]/div[1]/a[2]",
+    "description": "text=\"(114)\", href=/ten/tipul-de-ingrijire/ingrijire-zi/crema-de-zi-pentru-rege"
+  },
+  {
+    "category": "Button",
+    "tag": "button",
+    "xpath": "//*[@id=\"label_modal_5dutu0vbod\"]",
+    "description": "type=submit, id=label_modal_5dutu0vbod, text=\"Adăugați în coș\""
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[13]/div[3]/div/div[2]/div/div/div/div/div/div/div/div[5]/div/div/article/div/div[1]/a/div[1]/div/div[1]/div/picture/img",
+    "description": "src=https://medias.yves-rocher.ro/medias/?context=bWFzdGVyfGltYW"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[13]/div[3]/div/div[2]/div/div/div/div/div/div/div/div[5]/div/div/article/div/div[1]/a/div[1]/div/div[2]/div/picture/img",
+    "description": "src=https://medias.yves-rocher.ro/medias/?context=bWFzdGVyfGltYW"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//*[@id=\"label_modal_78e17dbvhv\"]",
+    "description": "id=label_modal_78e17dbvhv"
+  },
+  {
+    "category": "ARIA:Dialog",
+    "tag": "dialog",
+    "xpath": "//*[@id=\"modal_id_wishlist_login_63392\"]",
+    "description": "id=modal_id_wishlist_login_63392, label=\"Este necesară autentificarea\", role=dialog"
+  },
+  {
+    "category": "Button",
+    "tag": "button",
+    "xpath": "/html/body/div[1]/div[13]/div[3]/div/div[2]/div/div/div/div/div/div/div/div[5]/div/div/article/div/div[1]/div/div/div/dialog/div/div/div[2]/div/formtransform/button",
+    "description": "text=\"Continuați\""
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Ser corectorFlacon-pipetă30 ml\"]",
+    "description": "text=\"Ser corectorFlacon-pipetă30 ml\", href=/ten/tipul-de-ingrijire/seruri-si-tratament/ser-corector/p/6"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[@aria-label=\"Nota pentru acest produs este 4,3\"]",
+    "description": "label=\"Nota pentru acest produs este 4,3\", text=\"Evaluarea pentru acest produs este 4,3\", href=/ten/tipul-de-ingrijire/seruri-si-tratament/ser-corector/p/6"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"(25)\"]",
+    "description": "text=\"(25)\", href=/ten/tipul-de-ingrijire/seruri-si-tratament/ser-corector/p/6"
+  },
+  {
+    "category": "Button",
+    "tag": "button",
+    "xpath": "//*[@id=\"label_modal_0voujsj8se\"]",
+    "description": "type=submit, id=label_modal_0voujsj8se, text=\"Adăugați în coș\""
+  },
+  {
+    "category": "Button",
+    "tag": "button",
+    "xpath": "//button[@aria-label=\"Next\"]",
+    "description": "type=button, label=\"Next\", text=\"Next\""
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"DESCOPERĂ ANTI-AGE GLOBAL\"]",
+    "description": "text=\"DESCOPERĂ ANTI-AGE GLOBAL\", href=/antiage-global4"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[13]/div[5]/div[2]/div/div[1]/div[1]/div/div/div/div/div/div/div/div[1]/div/div/article/div/div[1]/a/div[1]/div/div[1]/div/picture/img",
+    "description": "src=https://medias.yves-rocher.ro/medias/?context=bWFzdGVyfGltYW"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[13]/div[5]/div[2]/div/div[1]/div[1]/div/div/div/div/div/div/div/div[1]/div/div/article/div/div[1]/a/div[1]/div/div[2]/div/picture/img",
+    "description": "src=https://medias.yves-rocher.ro/medias/?context=bWFzdGVyfGltYW"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//*[@id=\"label_modal_pslevv4ds7\"]",
+    "description": "id=label_modal_pslevv4ds7"
+  },
+  {
+    "category": "Button",
+    "tag": "button",
+    "xpath": "/html/body/div[1]/div[13]/div[5]/div[2]/div/div[1]/div[1]/div/div/div/div/div/div/div/div[1]/div/div/article/div/div[1]/div/div/div/dialog/div/div/div[2]/div/formtransform/button",
+    "description": "text=\"Continuați\""
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[13]/div[5]/div[2]/div/div[1]/div[1]/div/div/div/div/div/div/div/div[1]/div/div/article/div/a",
+    "description": "text=\"Micro-ser pentru luminozitate absolutăFlacon-pompă30 ml\", href=/ten/tipul-de-ingrijire/seruri-si-tratament/micro-ser-pentru"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[13]/div[5]/div[2]/div/div[1]/div[1]/div/div/div/div/div/div/div/div[1]/div/div/article/div/div[2]/div[1]/div[1]/a[1]",
+    "description": "label=\"Nota pentru acest produs este 4,7\", text=\"Evaluarea pentru acest produs este 4,7\", href=/ten/tipul-de-ingrijire/seruri-si-tratament/micro-ser-pentru"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[13]/div[5]/div[2]/div/div[1]/div[1]/div/div/div/div/div/div/div/div[1]/div/div/article/div/div[2]/div[1]/div[1]/a[2]",
+    "description": "text=\"(245)\", href=/ten/tipul-de-ingrijire/seruri-si-tratament/micro-ser-pentru"
+  },
+  {
+    "category": "Button",
+    "tag": "button",
+    "xpath": "//*[@id=\"label_modal_p50nruuiut\"]",
+    "description": "type=submit, id=label_modal_p50nruuiut, text=\"Adăugați în coș\""
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[13]/div[5]/div[2]/div/div[1]/div[1]/div/div/div/div/div/div/div/div[2]/div/div/article/div/div[1]/a/div[1]/div/div[1]/div/picture/img",
+    "description": "src=https://medias.yves-rocher.ro/medias/?context=bWFzdGVyfGltYW"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[13]/div[5]/div[2]/div/div[1]/div[1]/div/div/div/div/div/div/div/div[2]/div/div/article/div/div[1]/a/div[1]/div/div[2]/div/picture/img",
+    "description": "src=https://medias.yves-rocher.ro/medias/?context=bWFzdGVyfGltYW"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//*[@id=\"label_modal_a1p75b2nku\"]",
+    "description": "id=label_modal_a1p75b2nku"
+  },
+  {
+    "category": "Button",
+    "tag": "button",
+    "xpath": "/html/body/div[1]/div[13]/div[5]/div[2]/div/div[1]/div[1]/div/div/div/div/div/div/div/div[2]/div/div/article/div/div[1]/div/div/div/dialog/div/div/div[2]/div/formtransform/button",
+    "description": "text=\"Continuați\""
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[13]/div[5]/div[2]/div/div[1]/div[1]/div/div/div/div/div/div/div/div[2]/div/div/article/div/a",
+    "description": "text=\"Cremă de zi pentru regenerarea celulară a tenuluiCutie50 ml\", href=/ten/tipul-de-ingrijire/ingrijire-zi/crema-de-zi-pentru-rege"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[13]/div[5]/div[2]/div/div[1]/div[1]/div/div/div/div/div/div/div/div[2]/div/div/article/div/div[2]/div[1]/div[1]/a[1]",
+    "description": "label=\"Nota pentru acest produs este 4,6\", text=\"Evaluarea pentru acest produs este 4,6\", href=/ten/tipul-de-ingrijire/ingrijire-zi/crema-de-zi-pentru-rege"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[13]/div[5]/div[2]/div/div[1]/div[1]/div/div/div/div/div/div/div/div[2]/div/div/article/div/div[2]/div[1]/div[1]/a[2]",
+    "description": "text=\"(114)\", href=/ten/tipul-de-ingrijire/ingrijire-zi/crema-de-zi-pentru-rege"
+  },
+  {
+    "category": "Button",
+    "tag": "button",
+    "xpath": "//*[@id=\"label_modal_rgd5dldj7b\"]",
+    "description": "type=submit, id=label_modal_rgd5dldj7b, text=\"Adăugați în coș\""
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[13]/div[5]/div[2]/div/div[1]/div[1]/div/div/div/div/div/div/div/div[3]/div/div/article/div/div[1]/a/div[1]/div/div[1]/div/picture/img",
+    "description": "src=https://medias.yves-rocher.ro/medias/?context=bWFzdGVyfGltYW"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[13]/div[5]/div[2]/div/div[1]/div[1]/div/div/div/div/div/div/div/div[3]/div/div/article/div/div[1]/a/div[1]/div/div[2]/div/picture/img",
+    "description": "src=https://medias.yves-rocher.ro/medias/?context=bWFzdGVyfGltYW"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//*[@id=\"label_modal_29vn4shf55\"]",
+    "description": "id=label_modal_29vn4shf55"
+  },
+  {
+    "category": "ARIA:Dialog",
+    "tag": "dialog",
+    "xpath": "//*[@id=\"modal_id_wishlist_login_89450\"]",
+    "description": "id=modal_id_wishlist_login_89450, label=\"Este necesară autentificarea\", role=dialog"
+  },
+  {
+    "category": "Button",
+    "tag": "button",
+    "xpath": "/html/body/div[1]/div[13]/div[5]/div[2]/div/div[1]/div[1]/div/div/div/div/div/div/div/div[3]/div/div/article/div/div[1]/div/div/div/dialog/div/div/div[2]/div/formtransform/button",
+    "description": "text=\"Continuați\""
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[13]/div[5]/div[2]/div/div[1]/div[1]/div/div/div/div/div/div/div/div[3]/div/div/article/div/a",
+    "description": "text=\"Ser reparator de noapte cu efect de melatoninăFlacon-pipetă30 ml\", href=/ten/tipul-de-ingrijire/seruri-si-tratament/ser-reparator-de"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[13]/div[5]/div[2]/div/div[1]/div[1]/div/div/div/div/div/div/div/div[3]/div/div/article/div/div[2]/div[1]/div[1]/a[1]",
+    "description": "label=\"Nota pentru acest produs este 4,4\", text=\"Evaluarea pentru acest produs este 4,4\", href=/ten/tipul-de-ingrijire/seruri-si-tratament/ser-reparator-de"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"(115)\"]",
+    "description": "text=\"(115)\", href=/ten/tipul-de-ingrijire/seruri-si-tratament/ser-reparator-de"
+  },
+  {
+    "category": "Button",
+    "tag": "button",
+    "xpath": "//*[@id=\"label_modal_rskgej3njo\"]",
+    "description": "type=submit, id=label_modal_rskgej3njo, text=\"Adăugați în coș\""
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[13]/div[5]/div[2]/div/div[1]/div[1]/div/div/div/div/div/div/div/div[4]/div/div/article/div/div[1]/a/div[1]/div/div[1]/div/picture/img",
+    "description": "src=https://medias.yves-rocher.ro/medias/?context=bWFzdGVyfGltYW"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[13]/div[5]/div[2]/div/div[1]/div[1]/div/div/div/div/div/div/div/div[4]/div/div/article/div/div[1]/a/div[1]/div/div[2]/div/picture/img",
+    "description": "src=https://medias.yves-rocher.ro/medias/?context=bWFzdGVyfGltYW"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//*[@id=\"label_modal_crpasgkhao\"]",
+    "description": "id=label_modal_crpasgkhao"
+  },
+  {
+    "category": "ARIA:Dialog",
+    "tag": "dialog",
+    "xpath": "//*[@id=\"modal_id_wishlist_login_45846\"]",
+    "description": "id=modal_id_wishlist_login_45846, label=\"Este necesară autentificarea\", role=dialog"
+  },
+  {
+    "category": "Button",
+    "tag": "button",
+    "xpath": "/html/body/div[1]/div[13]/div[5]/div[2]/div/div[1]/div[1]/div/div/div/div/div/div/div/div[4]/div/div/article/div/div[1]/div/div/div/dialog/div/div/div[2]/div/formtransform/button",
+    "description": "text=\"Continuați\""
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Cremă cu acțiune intensă antirid 75 ml75 ml\"]",
+    "description": "text=\"Cremă cu acțiune intensă antirid 75 ml75 ml\", href=/ten/anti-ridur/reducerea-ridurilor-et-fermitate/crema-cu-ac"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[13]/div[5]/div[2]/div/div[1]/div[1]/div/div/div/div/div/div/div/div[4]/div/div/article/div/div[2]/div[1]/div[1]/a[1]",
+    "description": "label=\"Nota pentru acest produs este 4,8\", text=\"Evaluarea pentru acest produs este 4,8\", href=/ten/anti-ridur/reducerea-ridurilor-et-fermitate/crema-cu-ac"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"(22)\"]",
+    "description": "text=\"(22)\", href=/ten/anti-ridur/reducerea-ridurilor-et-fermitate/crema-cu-ac"
+  },
+  {
+    "category": "Button",
+    "tag": "button",
+    "xpath": "//*[@id=\"label_modal_gh7301lsio\"]",
+    "description": "type=submit, id=label_modal_gh7301lsio, text=\"Adăugați în coș\""
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[13]/div[5]/div[2]/div/div[1]/div[1]/div/div/div/div/div/div/div/div[5]/div/div/article/div/div[1]/a/div[1]/div/div[1]/div/picture/img",
+    "description": "src=https://medias.yves-rocher.ro/medias/?context=bWFzdGVyfGltYW"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[13]/div[5]/div[2]/div/div[1]/div[1]/div/div/div/div/div/div/div/div[5]/div/div/article/div/div[1]/a/div[1]/div/div[2]/div/picture/img",
+    "description": "src=https://medias.yves-rocher.ro/medias/?context=bWFzdGVyfGltYW"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//*[@id=\"label_modal_tcf58os9ns\"]",
+    "description": "id=label_modal_tcf58os9ns"
+  },
+  {
+    "category": "ARIA:Dialog",
+    "tag": "dialog",
+    "xpath": "//*[@id=\"modal_id_wishlist_login_52003\"]",
+    "description": "id=modal_id_wishlist_login_52003, label=\"Este necesară autentificarea\", role=dialog"
+  },
+  {
+    "category": "Button",
+    "tag": "button",
+    "xpath": "/html/body/div[1]/div[13]/div[5]/div[2]/div/div[1]/div[1]/div/div/div/div/div/div/div/div[5]/div/div/article/div/div[1]/div/div/div/dialog/div/div/div[2]/div/formtransform/button",
+    "description": "text=\"Continuați\""
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Cremă contur ochi cu acțiune antirid și anti-pungi 14ml14 ml\"]",
+    "description": "text=\"Cremă contur ochi cu acțiune antirid și anti-pungi 14ml14 ml\", href=/ten/tipul-de-ingrijire/ingrijirea-ochilor/crema-contur-ochi"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[13]/div[5]/div[2]/div/div[1]/div[1]/div/div/div/div/div/div/div/div[5]/div/div/article/div/div[2]/div[1]/div[1]/a[1]",
+    "description": "label=\"Nota pentru acest produs este 4,4\", text=\"Evaluarea pentru acest produs este 4,4\", href=/ten/tipul-de-ingrijire/ingrijirea-ochilor/crema-contur-ochi"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"(603)\"]",
+    "description": "text=\"(603)\", href=/ten/tipul-de-ingrijire/ingrijirea-ochilor/crema-contur-ochi"
+  },
+  {
+    "category": "Button",
+    "tag": "button",
+    "xpath": "//*[@id=\"label_modal_s0qi5kdptg\"]",
+    "description": "type=submit, id=label_modal_s0qi5kdptg, text=\"Adăugați în coș\""
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[13]/div[5]/div[2]/div/div[1]/div[1]/p/a",
+    "description": "text=\"Arată mai multe\", href=/surpriza-ta/c/eye-cream-for-free"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[13]/div[5]/div[2]/div/div[2]/div[1]/div/div/div/div/div/div/div/div[1]/div/div/article/div/div[1]/a/div[1]/div/div[1]/div/picture/img",
+    "description": "src=https://medias.yves-rocher.ro/medias/?context=bWFzdGVyfGltYW"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[13]/div[5]/div[2]/div/div[2]/div[1]/div/div/div/div/div/div/div/div[1]/div/div/article/div/div[1]/a/div[1]/div/div[2]/div/picture/img",
+    "description": "src=https://medias.yves-rocher.ro/medias/?context=bWFzdGVyfGltYW"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//*[@id=\"label_modal_mjvcavufvr\"]",
+    "description": "id=label_modal_mjvcavufvr"
+  },
+  {
+    "category": "ARIA:Dialog",
+    "tag": "dialog",
+    "xpath": "//*[@id=\"modal_id_wishlist_login_30137\"]",
+    "description": "id=modal_id_wishlist_login_30137, label=\"Este necesară autentificarea\", role=dialog"
+  },
+  {
+    "category": "Button",
+    "tag": "button",
+    "xpath": "/html/body/div[1]/div[13]/div[5]/div[2]/div/div[2]/div[1]/div/div/div/div/div/div/div/div[1]/div/div/article/div/div[1]/div/div/div/dialog/div/div/div[2]/div/formtransform/button",
+    "description": "text=\"Continuați\""
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Apă de parfum L'Evidence 100 ml100 ml\"]",
+    "description": "text=\"Apă de parfum L'Evidence 100 ml100 ml\", href=/parfum/parfum-de-dama/apa-de-parfum/apa-de-parfum-l-evidenc"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[13]/div[5]/div[2]/div/div[2]/div[1]/div/div/div/div/div/div/div/div[1]/div/div/article/div/div[2]/div[1]/div[1]/a[1]",
+    "description": "label=\"Nota pentru acest produs este 4,7\", text=\"Evaluarea pentru acest produs este 4,7\", href=/parfum/parfum-de-dama/apa-de-parfum/apa-de-parfum-l-evidenc"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"(1189)\"]",
+    "description": "text=\"(1189)\", href=/parfum/parfum-de-dama/apa-de-parfum/apa-de-parfum-l-evidenc"
+  },
+  {
+    "category": "Button",
+    "tag": "button",
+    "xpath": "//*[@id=\"label_modal_8naia2f8po\"]",
+    "description": "type=submit, id=label_modal_8naia2f8po, text=\"Adăugați în coș\""
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[13]/div[5]/div[2]/div/div[2]/div[1]/div/div/div/div/div/div/div/div[2]/div/div/article/div/div[1]/a/div[1]/div/div[1]/div/picture/img",
+    "description": "src=https://medias.yves-rocher.ro/medias/?context=bWFzdGVyfGltYW"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[13]/div[5]/div[2]/div/div[2]/div[1]/div/div/div/div/div/div/div/div[2]/div/div/article/div/div[1]/a/div[1]/div/div[2]/div/picture/img",
+    "description": "src=https://medias.yves-rocher.ro/medias/?context=bWFzdGVyfGltYW"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//*[@id=\"label_modal_uuloiapiot\"]",
+    "description": "id=label_modal_uuloiapiot"
+  },
+  {
+    "category": "ARIA:Dialog",
+    "tag": "dialog",
+    "xpath": "//*[@id=\"modal_id_wishlist_login_87444\"]",
+    "description": "id=modal_id_wishlist_login_87444, label=\"Este necesară autentificarea\", role=dialog"
+  },
+  {
+    "category": "Button",
+    "tag": "button",
+    "xpath": "/html/body/div[1]/div[13]/div[5]/div[2]/div/div[2]/div[1]/div/div/div/div/div/div/div/div[2]/div/div/article/div/div[1]/div/div/div/dialog/div/div/div[2]/div/formtransform/button",
+    "description": "text=\"Continuați\""
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Apă de toaletă Vaporizator 100 mlVaporizator100 ml\"]",
+    "description": "text=\"Apă de toaletă Vaporizator 100 mlVaporizator100 ml\", href=/parfum/parfumuri-masculine/apa-de-toaleta/apa-de-toaleta-va"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[13]/div[5]/div[2]/div/div[2]/div[1]/div/div/div/div/div/div/div/div[2]/div/div/article/div/div[2]/div[1]/div[1]/a[1]",
+    "description": "label=\"Nota pentru acest produs este 4,6\", text=\"Evaluarea pentru acest produs este 4,6\", href=/parfum/parfumuri-masculine/apa-de-toaleta/apa-de-toaleta-va"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"(662)\"]",
+    "description": "text=\"(662)\", href=/parfum/parfumuri-masculine/apa-de-toaleta/apa-de-toaleta-va"
+  },
+  {
+    "category": "Button",
+    "tag": "button",
+    "xpath": "//*[@id=\"label_modal_qcvol6vi7p\"]",
+    "description": "type=submit, id=label_modal_qcvol6vi7p, text=\"Adăugați în coș\""
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[13]/div[5]/div[2]/div/div[2]/div[1]/div/div/div/div/div/div/div/div[3]/div/div/article/div/div[1]/a/div[1]/div/div[1]/div/picture/img",
+    "description": "src=https://medias.yves-rocher.ro/medias/?context=bWFzdGVyfGltYW"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[13]/div[5]/div[2]/div/div[2]/div[1]/div/div/div/div/div/div/div/div[3]/div/div/article/div/div[1]/a/div[1]/div/div[2]/div/picture/img",
+    "description": "src=https://medias.yves-rocher.ro/medias/?context=bWFzdGVyfGltYW"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//*[@id=\"label_modal_f2f2nefc35\"]",
+    "description": "id=label_modal_f2f2nefc35"
+  },
+  {
+    "category": "ARIA:Dialog",
+    "tag": "dialog",
+    "xpath": "//*[@id=\"modal_id_wishlist_login_13726\"]",
+    "description": "id=modal_id_wishlist_login_13726, label=\"Este necesară autentificarea\", role=dialog"
+  },
+  {
+    "category": "Button",
+    "tag": "button",
+    "xpath": "/html/body/div[1]/div[13]/div[5]/div[2]/div/div[2]/div[1]/div/div/div/div/div/div/div/div[3]/div/div/article/div/div[1]/div/div/div/dialog/div/div/div[2]/div/formtransform/button",
+    "description": "text=\"Continuați\""
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Apă de toaletă NaturelleVaporizator75 ml\"]",
+    "description": "text=\"Apă de toaletă NaturelleVaporizator75 ml\", href=/parfum/parfum-de-dama/apa-de-toaleta/apa-de-toaleta-naturel"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[13]/div[5]/div[2]/div/div[2]/div[1]/div/div/div/div/div/div/div/div[3]/div/div/article/div/div[2]/div[1]/div[1]/a[1]",
+    "description": "label=\"Nota pentru acest produs este 4,7\", text=\"Evaluarea pentru acest produs este 4,7\", href=/parfum/parfum-de-dama/apa-de-toaleta/apa-de-toaleta-naturel"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"(643)\"]",
+    "description": "text=\"(643)\", href=/parfum/parfum-de-dama/apa-de-toaleta/apa-de-toaleta-naturel"
+  },
+  {
+    "category": "Button",
+    "tag": "button",
+    "xpath": "//*[@id=\"label_modal_gaofghmpks\"]",
+    "description": "type=submit, id=label_modal_gaofghmpks, text=\"Adăugați în coș\""
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[13]/div[5]/div[2]/div/div[2]/div[1]/div/div/div/div/div/div/div/div[4]/div/div/article/div/div[1]/a/div[1]/div/div[1]/div/picture/img",
+    "description": "src=https://medias.yves-rocher.ro/medias/?context=bWFzdGVyfGltYW"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[13]/div[5]/div[2]/div/div[2]/div[1]/div/div/div/div/div/div/div/div[4]/div/div/article/div/div[1]/a/div[1]/div/div[2]/div/picture/img",
+    "description": "src=https://medias.yves-rocher.ro/medias/?context=bWFzdGVyfGltYW"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//*[@id=\"label_modal_ns5d2rafgd\"]",
+    "description": "id=label_modal_ns5d2rafgd"
+  },
+  {
+    "category": "ARIA:Dialog",
+    "tag": "dialog",
+    "xpath": "//*[@id=\"modal_id_wishlist_login_10968\"]",
+    "description": "id=modal_id_wishlist_login_10968, label=\"Este necesară autentificarea\", role=dialog"
+  },
+  {
+    "category": "Button",
+    "tag": "button",
+    "xpath": "/html/body/div[1]/div[13]/div[5]/div[2]/div/div[2]/div[1]/div/div/div/div/div/div/div/div[4]/div/div/article/div/div[1]/div/div/div/dialog/div/div/div[2]/div/formtransform/button",
+    "description": "text=\"Continuați\""
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Apă de toaletă Bois de SaugeVaporizator50 ml\"]",
+    "description": "text=\"Apă de toaletă Bois de SaugeVaporizator50 ml\", href=/parfum/parfumuri-masculine/apa-de-toaleta-bois-de-sauge/p/0"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[13]/div[5]/div[2]/div/div[2]/div[1]/div/div/div/div/div/div/div/div[4]/div/div/article/div/div[2]/div[1]/div[1]/a[1]",
+    "description": "label=\"Nota pentru acest produs este 4,7\", text=\"Evaluarea pentru acest produs este 4,7\", href=/parfum/parfumuri-masculine/apa-de-toaleta-bois-de-sauge/p/0"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"(55)\"]",
+    "description": "text=\"(55)\", href=/parfum/parfumuri-masculine/apa-de-toaleta-bois-de-sauge/p/0"
+  },
+  {
+    "category": "Button",
+    "tag": "button",
+    "xpath": "//*[@id=\"label_modal_0bb10snngk\"]",
+    "description": "type=submit, id=label_modal_0bb10snngk, text=\"Adăugați în coș\""
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[13]/div[5]/div[2]/div/div[2]/div[1]/div/div/div/div/div/div/div/div[5]/div/div/article/div/div[1]/a/div[1]/div/div[1]/div/picture/img",
+    "description": "src=https://medias.yves-rocher.ro/medias/?context=bWFzdGVyfGltYW"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[13]/div[5]/div[2]/div/div[2]/div[1]/div/div/div/div/div/div/div/div[5]/div/div/article/div/div[1]/a/div[1]/div/div[2]/div/picture/img",
+    "description": "src=https://medias.yves-rocher.ro/medias/?context=bWFzdGVyfGltYW"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//*[@id=\"label_modal_4a11kgqin5\"]",
+    "description": "id=label_modal_4a11kgqin5"
+  },
+  {
+    "category": "ARIA:Dialog",
+    "tag": "dialog",
+    "xpath": "//*[@id=\"modal_id_wishlist_login_30466\"]",
+    "description": "id=modal_id_wishlist_login_30466, label=\"Este necesară autentificarea\", role=dialog"
+  },
+  {
+    "category": "Button",
+    "tag": "button",
+    "xpath": "/html/body/div[1]/div[13]/div[5]/div[2]/div/div[2]/div[1]/div/div/div/div/div/div/div/div[5]/div/div/article/div/div[1]/div/div/div/dialog/div/div/div[2]/div/formtransform/button",
+    "description": "text=\"Continuați\""
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Apă de parfum Comme une Evidence 50 ml50 ml\"]",
+    "description": "text=\"Apă de parfum Comme une Evidence 50 ml50 ml\", href=/parfum/parfum-de-dama/apa-de-parfum/apa-de-parfum-comme-une"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[13]/div[5]/div[2]/div/div[2]/div[1]/div/div/div/div/div/div/div/div[5]/div/div/article/div/div[2]/div[1]/div[1]/a[1]",
+    "description": "label=\"Nota pentru acest produs este 4,7\", text=\"Evaluarea pentru acest produs este 4,7\", href=/parfum/parfum-de-dama/apa-de-parfum/apa-de-parfum-comme-une"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"(1068)\"]",
+    "description": "text=\"(1068)\", href=/parfum/parfum-de-dama/apa-de-parfum/apa-de-parfum-comme-une"
+  },
+  {
+    "category": "Button",
+    "tag": "button",
+    "xpath": "//*[@id=\"label_modal_h3sgpcresn\"]",
+    "description": "type=submit, id=label_modal_h3sgpcresn, text=\"Adăugați în coș\""
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[13]/div[5]/div[2]/div/div[2]/div[1]/p/a",
+    "description": "text=\"Arată mai multe\", href=/selectie-de-parfumuri/c/fragrances-2026"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[13]/div[5]/div[2]/div/div[3]/div[1]/div/div/div/div/div/div/div/div[1]/div/div/article/div/div[1]/a/div[1]/div/div[1]/div/picture/img",
+    "description": "src=https://medias.yves-rocher.ro/medias/?context=bWFzdGVyfGltYW"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[13]/div[5]/div[2]/div/div[3]/div[1]/div/div/div/div/div/div/div/div[1]/div/div/article/div/div[1]/a/div[1]/div/div[2]/div/picture/img",
+    "description": "src=https://medias.yves-rocher.ro/medias/?context=bWFzdGVyfGltYW"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//*[@id=\"label_modal_0lbdlfi01s\"]",
+    "description": "id=label_modal_0lbdlfi01s"
+  },
+  {
+    "category": "ARIA:Dialog",
+    "tag": "dialog",
+    "xpath": "//*[@id=\"modal_id_wishlist_login_50118\"]",
+    "description": "id=modal_id_wishlist_login_50118, label=\"Este necesară autentificarea\", role=dialog"
+  },
+  {
+    "category": "Button",
+    "tag": "button",
+    "xpath": "/html/body/div[1]/div[13]/div[5]/div[2]/div/div[3]/div[1]/div/div/div/div/div/div/div/div[1]/div/div/article/div/div[1]/div/div/div/dialog/div/div/div[2]/div/formtransform/button",
+    "description": "text=\"Continuați\""
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Gel de duș Alge Sălbatice & Fenicul Marin 200ml200 ml\"]",
+    "description": "text=\"Gel de duș Alge Sălbatice & Fenicul Marin 200ml200 ml\", href=/corp-si-baie/baie-si-dus/sapunuri-lichide-pentru-maini-si-s"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[13]/div[5]/div[2]/div/div[3]/div[1]/div/div/div/div/div/div/div/div[1]/div/div/article/div/div[2]/div[1]/div[1]/a[1]",
+    "description": "label=\"Nota pentru acest produs este 4,7\", text=\"Evaluarea pentru acest produs este 4,7\", href=/corp-si-baie/baie-si-dus/sapunuri-lichide-pentru-maini-si-s"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"(1440)\"]",
+    "description": "text=\"(1440)\", href=/corp-si-baie/baie-si-dus/sapunuri-lichide-pentru-maini-si-s"
+  },
+  {
+    "category": "Button",
+    "tag": "button",
+    "xpath": "//*[@id=\"label_modal_94fn963rm5\"]",
+    "description": "type=submit, id=label_modal_94fn963rm5, text=\"Adăugați în coș\""
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[13]/div[5]/div[2]/div/div[3]/div[1]/div/div/div/div/div/div/div/div[2]/div/div/article/div/div[1]/a/div[1]/div/div[1]/div/picture/img",
+    "description": "src=https://medias.yves-rocher.ro/medias/?context=bWFzdGVyfGltYW"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[13]/div[5]/div[2]/div/div[3]/div[1]/div/div/div/div/div/div/div/div[2]/div/div/article/div/div[1]/a/div[1]/div/div[2]/div/picture/img",
+    "description": "src=https://medias.yves-rocher.ro/medias/?context=bWFzdGVyfGltYW"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//*[@id=\"label_modal_tcqo9k54ug\"]",
+    "description": "id=label_modal_tcqo9k54ug"
+  },
+  {
+    "category": "ARIA:Dialog",
+    "tag": "dialog",
+    "xpath": "//*[@id=\"modal_id_wishlist_login_14947\"]",
+    "description": "id=modal_id_wishlist_login_14947, label=\"Este necesară autentificarea\", role=dialog"
+  },
+  {
+    "category": "Button",
+    "tag": "button",
+    "xpath": "/html/body/div[1]/div[13]/div[5]/div[2]/div/div[3]/div[1]/div/div/div/div/div/div/div/div[2]/div/div/article/div/div[1]/div/div/div/dialog/div/div/div[2]/div/formtransform/button",
+    "description": "text=\"Continuați\""
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Gel de duș Măsline & Petit Grain 200 ml200 ml\"]",
+    "description": "text=\"Gel de duș Măsline & Petit Grain 200 ml200 ml\", href=/corp-si-baie/baie-si-dus/sapunuri-lichide-pentru-maini-si-s"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[@aria-label=\"Nota pentru acest produs este 5\"]",
+    "description": "label=\"Nota pentru acest produs este 5\", text=\"Evaluarea pentru acest produs este 5\", href=/corp-si-baie/baie-si-dus/sapunuri-lichide-pentru-maini-si-s"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"(8)\"]",
+    "description": "text=\"(8)\", href=/corp-si-baie/baie-si-dus/sapunuri-lichide-pentru-maini-si-s"
+  },
+  {
+    "category": "Button",
+    "tag": "button",
+    "xpath": "//*[@id=\"label_modal_9apeaipsuf\"]",
+    "description": "type=submit, id=label_modal_9apeaipsuf, text=\"Adăugați în coș\""
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[13]/div[5]/div[2]/div/div[3]/div[1]/div/div/div/div/div/div/div/div[3]/div/div/article/div/div[1]/a/div[1]/div/div[1]/div/picture/img",
+    "description": "src=https://medias.yves-rocher.ro/medias/?context=bWFzdGVyfGltYW"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[13]/div[5]/div[2]/div/div[3]/div[1]/div/div/div/div/div/div/div/div[3]/div/div/article/div/div[1]/a/div[1]/div/div[2]/div/picture/img",
+    "description": "src=https://medias.yves-rocher.ro/medias/?context=bWFzdGVyfGltYW"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//*[@id=\"label_modal_i9an59egeg\"]",
+    "description": "id=label_modal_i9an59egeg"
+  },
+  {
+    "category": "ARIA:Dialog",
+    "tag": "dialog",
+    "xpath": "//*[@id=\"modal_id_wishlist_login_99253\"]",
+    "description": "id=modal_id_wishlist_login_99253, label=\"Este necesară autentificarea\", role=dialog"
+  },
+  {
+    "category": "Button",
+    "tag": "button",
+    "xpath": "/html/body/div[1]/div[13]/div[5]/div[2]/div/div[3]/div[1]/div/div/div/div/div/div/div/div[3]/div/div/article/div/div[1]/div/div/div/dialog/div/div/div[2]/div/formtransform/button",
+    "description": "text=\"Continuați\""
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Gel de duș Mango & Coriandru 200ml200 ml\"]",
+    "description": "text=\"Gel de duș Mango & Coriandru 200ml200 ml\", href=/corp-si-baie/baie-si-dus/sapunuri-lichide-pentru-maini-si-s"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[13]/div[5]/div[2]/div/div[3]/div[1]/div/div/div/div/div/div/div/div[3]/div/div/article/div/div[2]/div[1]/div[1]/a[1]",
+    "description": "label=\"Nota pentru acest produs este 4,7\", text=\"Evaluarea pentru acest produs este 4,7\", href=/corp-si-baie/baie-si-dus/sapunuri-lichide-pentru-maini-si-s"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"(671)\"]",
+    "description": "text=\"(671)\", href=/corp-si-baie/baie-si-dus/sapunuri-lichide-pentru-maini-si-s"
+  },
+  {
+    "category": "Button",
+    "tag": "button",
+    "xpath": "//*[@id=\"label_modal_55ebbihkri\"]",
+    "description": "type=submit, id=label_modal_55ebbihkri, text=\"Adăugați în coș\""
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[13]/div[5]/div[2]/div/div[3]/div[1]/div/div/div/div/div/div/div/div[4]/div/div/article/div/div[1]/a/div[1]/div/div[1]/div/picture/img",
+    "description": "src=https://medias.yves-rocher.ro/medias/?context=bWFzdGVyfGltYW"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[13]/div[5]/div[2]/div/div[3]/div[1]/div/div/div/div/div/div/div/div[4]/div/div/article/div/div[1]/a/div[1]/div/div[2]/div/picture/img",
+    "description": "src=https://medias.yves-rocher.ro/medias/?context=bWFzdGVyfGltYW"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//*[@id=\"label_modal_clms085hjr\"]",
+    "description": "id=label_modal_clms085hjr"
+  },
+  {
+    "category": "ARIA:Dialog",
+    "tag": "dialog",
+    "xpath": "//*[@id=\"modal_id_wishlist_login_99217\"]",
+    "description": "id=modal_id_wishlist_login_99217, label=\"Este necesară autentificarea\", role=dialog"
+  },
+  {
+    "category": "Button",
+    "tag": "button",
+    "xpath": "/html/body/div[1]/div[13]/div[5]/div[2]/div/div[3]/div[1]/div/div/div/div/div/div/div/div[4]/div/div/article/div/div[1]/div/div/div/dialog/div/div/div[2]/div/formtransform/button",
+    "description": "text=\"Continuați\""
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Gel de duș Argan & Trandafir Bio din Maroc 200ml200 ml\"]",
+    "description": "text=\"Gel de duș Argan & Trandafir Bio din Maroc 200ml200 ml\", href=/corp-si-baie/baie-si-dus/sapunuri-lichide-pentru-maini-si-s"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[13]/div[5]/div[2]/div/div[3]/div[1]/div/div/div/div/div/div/div/div[4]/div/div/article/div/div[2]/div[1]/div[1]/a[1]",
+    "description": "label=\"Nota pentru acest produs este 4,8\", text=\"Evaluarea pentru acest produs este 4,8\", href=/corp-si-baie/baie-si-dus/sapunuri-lichide-pentru-maini-si-s"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"(1483)\"]",
+    "description": "text=\"(1483)\", href=/corp-si-baie/baie-si-dus/sapunuri-lichide-pentru-maini-si-s"
+  },
+  {
+    "category": "Button",
+    "tag": "button",
+    "xpath": "//*[@id=\"label_modal_5rkq7mef0s\"]",
+    "description": "type=submit, id=label_modal_5rkq7mef0s, text=\"Adăugați în coș\""
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[13]/div[5]/div[2]/div/div[3]/div[1]/div/div/div/div/div/div/div/div[5]/div/div/article/div/div[1]/a/div[1]/div/div[1]/div/picture/img",
+    "description": "src=https://medias.yves-rocher.ro/medias/?context=bWFzdGVyfGltYW"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[13]/div[5]/div[2]/div/div[3]/div[1]/div/div/div/div/div/div/div/div[5]/div/div/article/div/div[1]/a/div[1]/div/div[2]/div/picture/img",
+    "description": "src=https://medias.yves-rocher.ro/medias/?context=bWFzdGVyfGltYW"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//*[@id=\"label_modal_7stv253vkb\"]",
+    "description": "id=label_modal_7stv253vkb"
+  },
+  {
+    "category": "ARIA:Dialog",
+    "tag": "dialog",
+    "xpath": "//*[@id=\"modal_id_wishlist_login_17113\"]",
+    "description": "id=modal_id_wishlist_login_17113, label=\"Este necesară autentificarea\", role=dialog"
+  },
+  {
+    "category": "Button",
+    "tag": "button",
+    "xpath": "/html/body/div[1]/div[13]/div[5]/div[2]/div/div[3]/div[1]/div/div/div/div/div/div/div/div[5]/div/div/article/div/div[1]/div/div/div/dialog/div/div/div[2]/div/formtransform/button",
+    "description": "text=\"Continuați\""
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Gel de duș Verbină & MușețelFlacon200 ml\"]",
+    "description": "text=\"Gel de duș Verbină & MușețelFlacon200 ml\", href=/corp-si-baie/baie-si-dus/gel-de-dus-si-ulei-de-dus/gel-de-d"
+  },
+  {
+    "category": "Button",
+    "tag": "button",
+    "xpath": "//*[@id=\"label_modal_uha1sdvs1o\"]",
+    "description": "type=submit, id=label_modal_uha1sdvs1o, text=\"Adăugați în coș\""
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[13]/div[5]/div[2]/div/div[3]/div[1]/p/a",
+    "description": "text=\"Arată mai multe\", href=/gel-de-dus-bain-de-nature-200-ml/c/shower-gels-special-pric"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[@aria-label=\"Micro-serpentru luminozitate absolută\"]",
+    "description": "label=\"Micro-serpentru luminozitate absolută\", href=/ten/tipul-de-ingrijire/seruri-si-tratament/micro-ser-pentru"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[13]/div[6]/div[2]/article/ul/li[1]/div/img",
+    "description": "src=https://medias.yves-rocher.ro/medias/PECO-YR2603-IW-05-Homep"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[@aria-label=\"MascaraDefinire Miraculoasă\"]",
+    "description": "label=\"MascaraDefinire Miraculoasă\", href=/machiaj/ochi/rimel/p/03011"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[13]/div[6]/div[2]/article/ul/li[2]/div/img",
+    "description": "src=https://medias.yves-rocher.ro/medias/PECO-YR2603-IW-05-Homep"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[@aria-label=\"Apă de parfumBouquet Ambré\"]",
+    "description": "label=\"Apă de parfumBouquet Ambré\", href=/parfum/parfum-de-dama/apa-de-parfum/apa-de-parfum-bouquet-a"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[13]/div[6]/div[2]/article/ul/li[3]/div/img",
+    "description": "src=https://medias.yves-rocher.ro/medias/PECO-YR2603-IW-05-Homep"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[@aria-label=\"Cremă pentruregenerare celulară intensă\"]",
+    "description": "label=\"Cremă pentruregenerare celulară intensă\", href=/ten/tipul-de-ingrijire/ingrijire-zi/crema-pentru-regenerare"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[13]/div[6]/div[2]/article/ul/li[4]/div/img",
+    "description": "src=https://medias.yves-rocher.ro/medias/PECO-YR2603-IW-05-Homep"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[13]/div[7]/div[2]/div/div[1]/div/a",
+    "description": "text=\"MAGAZINELE NOASTREGăsește aici cel mai apropiat magazin Yves Rocher\", href=/magazine/SL"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[13]/div[7]/div[2]/div/div[1]/div/a/picture/source/img",
+    "description": "src=https://medias.yves-rocher.ro/medias/PECO-d-our-stores-banne"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[13]/div[7]/div[2]/div/div[2]/div/div[1]/div/a",
+    "description": "href=/gift"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[13]/div[7]/div[2]/div/div[2]/div/div[1]/div/a/picture/source/img",
+    "description": "src=https://medias.yves-rocher.ro/medias/YR2601-IW-15-GIFTS-550x"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[13]/div[7]/div[2]/div/div[2]/div/div[2]/div/a",
+    "description": "href=https://onelink.to/t2wamv"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[13]/div[7]/div[2]/div/div[2]/div/div[2]/div/a/picture/source/img",
+    "description": "src=https://medias.yves-rocher.ro/medias/YR2507-IW-48-HPbanner-a"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Valorificareageniului plantelor simple\"]",
+    "description": "text=\"Valorificareageniului plantelor simple\", href=/nase_zavazky#active"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Agroecologia, cultivarea unei amprente pozitive\"]",
+    "description": "text=\"Agroecologia, cultivarea unei amprente pozitive\", href=/nase_zavazky#agro"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Eco-concepția și impactul asupra mediului\"]",
+    "description": "text=\"Eco-concepția și impactul asupra mediului\", href=/nase_zavazky#packagin"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Protejarea biodiversității, de-a lungul istoriei\"]",
+    "description": "text=\"Protejarea biodiversității, de-a lungul istoriei\", href=/nase_zavazky#protect"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"DESCOPERĂ MAI MULTE DESPRE MARCA NOASTRĂ\"]",
+    "description": "text=\"DESCOPERĂ MAI MULTE DESPRE MARCA NOASTRĂ\", href=/o_nas"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[13]/div[9]/div[2]/div/div[1]/div/img",
+    "description": "src=https://medias.yves-rocher.ro/medias/PECO-brand-banner-bg-1."
+  },
+  {
+    "category": "Div",
+    "tag": "div",
+    "xpath": "/html/body/div[1]/div[13]/div[9]/div[2]/div/div[2]/div",
+    "description": "(no attributes)"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[13]/div[9]/div[2]/div/div[2]/div/img",
+    "description": "src=https://medias.yves-rocher.ro/medias/PECO-brand-banner-bg-2."
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/div[13]/div[10]/div[1]/article/aside/div/picture/source/img",
+    "description": "(no attributes)"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[13]/div[10]/div[3]/article/ul/li[1]/div/a",
+    "description": "href=https://www.facebook.com/YvesRocherRoumanie/"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "//img[@aria-label=\"facebook\"]",
+    "description": "label=\"facebook\", src=https://medias.yves-rocher.ro/medias/FB.svg?context=bWFzdGVy"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[13]/div[10]/div[3]/article/ul/li[2]/div/a",
+    "description": "href=https://www.instagram.com/yvesrocherro/"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "//img[@aria-label=\"instagram\"]",
+    "description": "label=\"instagram\", src=https://medias.yves-rocher.ro/medias/insta.svg?context=bWFzd"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[13]/div[10]/div[3]/article/ul/li[3]/div/a",
+    "description": "href=https://www.tiktok.com/@yvesrocherro"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "//img[@aria-label=\"tiktok\"]",
+    "description": "label=\"tiktok\", src=https://medias.yves-rocher.ro/medias/Socials.svg?context=bWF"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/div[13]/div[10]/div[3]/article/ul/li[4]/div/a",
+    "description": "href=https://www.youtube.com/user/yvesrocherromania"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "//img[@aria-label=\"youtube\"]",
+    "description": "label=\"youtube\", src=https://medias.yves-rocher.ro/medias/YouTube.svg?context=bWF"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/footer/div[1]/div/div[1]/div/div[1]/picture/source/img",
+    "description": "(no attributes)"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/footer/div[1]/div/div[2]/div/div[1]/picture/source/img",
+    "description": "(no attributes)"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/footer/div[1]/div/div[3]/div/div[1]/picture/source/img",
+    "description": "(no attributes)"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/footer/div[1]/div/div[4]/div/div[1]/picture/source/img",
+    "description": "(no attributes)"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/footer/div[1]/div/div[5]/div/div[1]/picture/source/img",
+    "description": "(no attributes)"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Lista magazinelor Yves Rocher\"]",
+    "description": "text=\"Lista magazinelor Yves Rocher\", href=/magazine/SL"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Regulament program de fidelitate\"]",
+    "description": "text=\"Regulament program de fidelitate\", href=/regulament-fidelitate25"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Regulament campanie\"]",
+    "description": "text=\"Regulament campanie\", href=/regulament_campanie"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Listă prețuri standard\"]",
+    "description": "text=\"Listă prețuri standard\", href=https://statics.yves-rocher.com/pdf/peco/ro/ListaPreturiSite"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Termeni Și Condiții ale Promoțiilor Curente\"]",
+    "description": "text=\"Termeni Și Condiții ale Promoțiilor Curente\", href=/promotion-terms-conditions"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Contacteaza ne\"]",
+    "description": "text=\"Contacteaza ne\", href=/contacteaza-ne"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Termeni și condiții de utilizare\"]",
+    "description": "text=\"Termeni și condiții de utilizare\", href=/termeni_si_conditii_de_utilizare"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/footer/div[2]/div[1]/div[1]/div/ul[5]/li[3]/a",
+    "description": "text=\"Termeni și condiții pentru vanzarea la distanță a produselor Yves Rocher\", href=/termeni_si_conditii_pentru_vanzarea_la_distanta_a_produselo"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Politica de confidențialitate\"]",
+    "description": "text=\"Politica de confidențialitate\", href=/politica_de_confidentialitate"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Protecția Consumatorilor - A.N.P.C.\"]",
+    "description": "text=\"Protecția Consumatorilor - A.N.P.C.\", href=https://anpc.ro/"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Cadouri Corporate\"]",
+    "description": "text=\"Cadouri Corporate\", href=/cadouri_corporate"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Cine suntem\"]",
+    "description": "text=\"Cine suntem\", href=/cine_suntem"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Expertiza noastră botanică\"]",
+    "description": "text=\"Expertiza noastră botanică\", href=/expertiza-noastra-botanica"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Angajamentele noastre\"]",
+    "description": "text=\"Angajamentele noastre\", href=/angajamentele_noastre"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/footer/div[2]/div[1]/div[1]/div/ul[6]/li[5]/a",
+    "description": "text=\"Certificări și parteneriate\", href=/certificrile_i_parteneriatele_noastre"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Întrebări frecvente\"]",
+    "description": "text=\"Întrebări frecvente\", href=/intrebari_frecvente"
+  },
+  {
+    "category": "Label",
+    "tag": "label",
+    "xpath": "//label[normalize-space()=\"Abonați-vă la newsletter:\"]",
+    "description": "text=\"Abonați-vă la newsletter:\""
+  },
+  {
+    "category": "Text Input",
+    "tag": "input",
+    "xpath": "//*[@id=\"mainFooterSearchInput\"]",
+    "description": "type=text, id=mainFooterSearchInput, name=email, label=\"Adresa de e-mail\""
+  },
+  {
+    "category": "Button",
+    "tag": "button",
+    "xpath": "//button[normalize-space()=\"OK\"]",
+    "description": "type=submit, text=\"OK\""
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//*[@id=\"label_modal_64pmee29o5\"]",
+    "description": "type=information, id=label_modal_64pmee29o5, text=\"Click Me\""
+  },
+  {
+    "category": "ARIA:Dialog",
+    "tag": "div",
+    "xpath": "//*[@id=\"modal_newsletter_pop_in_info\"]",
+    "description": "id=modal_newsletter_pop_in_info, role=dialog"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"conectare / înregistrare\"]",
+    "description": "text=\"conectare / înregistrare\", href=/my-personal-space/my-contact-preferences"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//*[@id=\"label_modal_ke8qarqlhm\"]",
+    "description": "type=information, id=label_modal_ke8qarqlhm, text=\"Click Me\""
+  },
+  {
+    "category": "ARIA:Dialog",
+    "tag": "div",
+    "xpath": "//*[@id=\"modal_newsletter_pop_in_captcah_error\"]",
+    "description": "id=modal_newsletter_pop_in_captcah_error, role=dialog"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"0374 977 000\"]",
+    "description": "text=\"0374 977 000\", href=tel:0374 977 000"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/footer/div[2]/div[1]/div[2]/div[2]/div/div/div/div[2]/img[1]",
+    "description": "src=https://medias.yves-rocher.ro/medias/PECO-footer-visa.png?co"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/footer/div[2]/div[1]/div[2]/div[2]/div/div/div/div[2]/img[2]",
+    "description": "src=https://medias.yves-rocher.ro/medias/PECO-footer-mastercard."
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/footer/div[2]/div[1]/div[2]/div[2]/div/div/div/div[2]/img[3]",
+    "description": "src=https://medias.yves-rocher.ro/medias/PECO-PLmaestro.svg?cont"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/footer/div[2]/div[1]/div[2]/div[2]/div/div/div/div[3]/img[1]",
+    "description": "src=https://medias.yves-rocher.ro/medias/YR-PECO-Apple-Pay-Mark-"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/footer/div[2]/div[1]/div[2]/div[2]/div/div/div/div[3]/img[2]",
+    "description": "src=https://medias.yves-rocher.ro/medias/image-3-.svg?context=bW"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/footer/div[2]/div[1]/div[2]/div[2]/div/div/div/div[3]/img[3]",
+    "description": "src=https://medias.yves-rocher.ro/medias/YR-PECO-BLIK.svg?contex"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/footer/div[2]/div[1]/div[2]/div[2]/div/div/div/div[4]/a[1]",
+    "description": "href=https://ec.europa.eu/consumers/odr/main/index.cfm?event=main"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/footer/div[2]/div[1]/div[2]/div[2]/div/div/div/div[4]/a[1]/img",
+    "description": "src=https://medias.yves-rocher.ro/medias/PECO-payment-labels-img"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/footer/div[2]/div[1]/div[2]/div[2]/div/div/div/div[4]/a[2]",
+    "description": "href=https://anpc.ro/ce-este-sal"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/footer/div[2]/div[1]/div[2]/div[2]/div/div/div/div[4]/a[2]/img",
+    "description": "src=https://medias.yves-rocher.ro/medias/PECO-payment-labels-img"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/footer/div[2]/div[1]/div[2]/div[2]/div/div/div/div[5]/a[1]",
+    "description": "href=https://apps.apple.com/ro/app/yves-rocher/id485296924?l=ro"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/footer/div[2]/div[1]/div[2]/div[2]/div/div/div/div[5]/a[1]/img",
+    "description": "src=https://medias.yves-rocher.ro/medias/PECO-RO-appstore.png?co"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/footer/div[2]/div[1]/div[2]/div[2]/div/div/div/div[5]/a[2]",
+    "description": "href=https://play.google.com/store/apps/details?id=com.yvesrocher"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/footer/div[2]/div[1]/div[2]/div[2]/div/div/div/div[5]/a[2]/img",
+    "description": "src=https://medias.yves-rocher.ro/medias/PECO-RO-google-play.png"
+  },
+  {
+    "category": "Label",
+    "tag": "label",
+    "xpath": "//label[normalize-space()=\"Urmăriți-ne pe:\"]",
+    "description": "text=\"Urmăriți-ne pe:\""
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/footer/div[2]/div[2]/div[1]/div/div/div/a[1]",
+    "description": "href=https://www.facebook.com/YvesRocherRoumanie/"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/footer/div[2]/div[2]/div[1]/div/div/div/a[1]/div/picture/source/img",
+    "description": "(no attributes)"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/footer/div[2]/div[2]/div[1]/div/div/div/a[2]",
+    "description": "href=https://www.instagram.com/yvesrocherro"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/footer/div[2]/div[2]/div[1]/div/div/div/a[2]/div/picture/source/img",
+    "description": "(no attributes)"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/footer/div[2]/div[2]/div[1]/div/div/div/a[3]",
+    "description": "href=https://www.youtube.com/user/yvesrocherromania"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/footer/div[2]/div[2]/div[1]/div/div/div/a[3]/div/picture/source/img",
+    "description": "(no attributes)"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "/html/body/div[1]/footer/div[2]/div[2]/div[1]/div/div/div/a[4]",
+    "description": "href=https://www.tiktok.com/@yvesrocherro"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[1]/footer/div[2]/div[2]/div[1]/div/div/div/a[4]/div/picture/source/img",
+    "description": "(no attributes)"
+  },
+  {
+    "category": "Label",
+    "tag": "label",
+    "xpath": "//label[normalize-space()=\"Yves Rocher la nivel mondial\"]",
+    "description": "text=\"Yves Rocher la nivel mondial\""
+  },
+  {
+    "category": "Button",
+    "tag": "button",
+    "xpath": "//button[normalize-space()=\"Treceți la site-ul web al altei țări\"]",
+    "description": "text=\"Treceți la site-ul web al altei țări\""
+  },
+  {
+    "category": "ARIA:Menuitem",
+    "tag": "li",
+    "xpath": "/html/body/div[1]/footer/div[2]/div[2]/div[2]/div/div/div/ul/li[1]",
+    "description": "role=menuitem"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Morocco / المغرب\"]",
+    "description": "text=\"Morocco / المغرب\", href=https://www.yves-rocher.ma/"
+  },
+  {
+    "category": "ARIA:Menuitem",
+    "tag": "li",
+    "xpath": "/html/body/div[1]/footer/div[2]/div[2]/div[2]/div/div/div/ul/li[2]",
+    "description": "role=menuitem"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Brazil / Brasil\"]",
+    "description": "text=\"Brazil / Brasil\", href=https://www.yves-rocher.com/"
+  },
+  {
+    "category": "ARIA:Menuitem",
+    "tag": "li",
+    "xpath": "/html/body/div[1]/footer/div[2]/div[2]/div[2]/div/div/div/ul/li[3]",
+    "description": "role=menuitem"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Canada\"]",
+    "description": "text=\"Canada\", href=https://www.yvesrocher.ca/"
+  },
+  {
+    "category": "ARIA:Menuitem",
+    "tag": "li",
+    "xpath": "/html/body/div[1]/footer/div[2]/div[2]/div[2]/div/div/div/ul/li[4]",
+    "description": "role=menuitem"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Mexico / México\"]",
+    "description": "text=\"Mexico / México\", href=https://www.yvesrocher.com.mx/"
+  },
+  {
+    "category": "ARIA:Menuitem",
+    "tag": "li",
+    "xpath": "/html/body/div[1]/footer/div[2]/div[2]/div[2]/div/div/div/ul/li[5]",
+    "description": "role=menuitem"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"U.S.A\"]",
+    "description": "text=\"U.S.A\", href=https://www.yvesrocherusa.com/"
+  },
+  {
+    "category": "ARIA:Menuitem",
+    "tag": "li",
+    "xpath": "/html/body/div[1]/footer/div[2]/div[2]/div[2]/div/div/div/ul/li[6]",
+    "description": "role=menuitem"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"China / 中国\"]",
+    "description": "text=\"China / 中国\", href=https://www.yves-rocher.com/"
+  },
+  {
+    "category": "ARIA:Menuitem",
+    "tag": "li",
+    "xpath": "/html/body/div[1]/footer/div[2]/div[2]/div[2]/div/div/div/ul/li[7]",
+    "description": "role=menuitem"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Israel / ישראל\"]",
+    "description": "text=\"Israel / ישראל\", href=https://www.yvesrocher.co.il"
+  },
+  {
+    "category": "ARIA:Menuitem",
+    "tag": "li",
+    "xpath": "/html/body/div[1]/footer/div[2]/div[2]/div[2]/div/div/div/ul/li[8]",
+    "description": "role=menuitem"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Kazakhstan / Қазақстан\"]",
+    "description": "text=\"Kazakhstan / Қазақстан\", href=https://www.yves-rocher.kz/"
+  },
+  {
+    "category": "ARIA:Menuitem",
+    "tag": "li",
+    "xpath": "/html/body/div[1]/footer/div[2]/div[2]/div[2]/div/div/div/ul/li[9]",
+    "description": "role=menuitem"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Thailand / ประเทศไทย\"]",
+    "description": "text=\"Thailand / ประเทศไทย\", href=https://www.yves-rocher.co.th"
+  },
+  {
+    "category": "ARIA:Menuitem",
+    "tag": "li",
+    "xpath": "/html/body/div[1]/footer/div[2]/div[2]/div[2]/div/div/div/ul/li[10]",
+    "description": "role=menuitem"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Turkey / Türkiye\"]",
+    "description": "text=\"Turkey / Türkiye\", href=https://www.yvesrocher.com.tr/"
+  },
+  {
+    "category": "ARIA:Menuitem",
+    "tag": "li",
+    "xpath": "/html/body/div[1]/footer/div[2]/div[2]/div[2]/div/div/div/ul/li[11]",
+    "description": "role=menuitem"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Austria / Österreich\"]",
+    "description": "text=\"Austria / Österreich\", href=https://www.yves-rocher.at/"
+  },
+  {
+    "category": "ARIA:Menuitem",
+    "tag": "li",
+    "xpath": "/html/body/div[1]/footer/div[2]/div[2]/div[2]/div/div/div/ul/li[12]",
+    "description": "role=menuitem"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Belarus / Беларусь\"]",
+    "description": "text=\"Belarus / Беларусь\", href=https://www.y-r.by/"
+  },
+  {
+    "category": "ARIA:Menuitem",
+    "tag": "li",
+    "xpath": "/html/body/div[1]/footer/div[2]/div[2]/div[2]/div/div/div/ul/li[13]",
+    "description": "role=menuitem"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Belgium / België\"]",
+    "description": "text=\"Belgium / België\", href=https://www.yves-rocher.be/"
+  },
+  {
+    "category": "ARIA:Menuitem",
+    "tag": "li",
+    "xpath": "/html/body/div[1]/footer/div[2]/div[2]/div[2]/div/div/div/ul/li[14]",
+    "description": "role=menuitem"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Croatia / Hrvatska\"]",
+    "description": "text=\"Croatia / Hrvatska\", href=https://yves-rocher.com.hr/"
+  },
+  {
+    "category": "ARIA:Menuitem",
+    "tag": "li",
+    "xpath": "/html/body/div[1]/footer/div[2]/div[2]/div[2]/div/div/div/ul/li[15]",
+    "description": "role=menuitem"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Czech Republic / česká republika\"]",
+    "description": "text=\"Czech Republic / česká republika\", href=https://www.yves-rocher.cz/"
+  },
+  {
+    "category": "ARIA:Menuitem",
+    "tag": "li",
+    "xpath": "/html/body/div[1]/footer/div[2]/div[2]/div[2]/div/div/div/ul/li[16]",
+    "description": "role=menuitem"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Denmark / Danmark\"]",
+    "description": "text=\"Denmark / Danmark\", href=https://www.yves-rocher.dk/"
+  },
+  {
+    "category": "ARIA:Menuitem",
+    "tag": "li",
+    "xpath": "/html/body/div[1]/footer/div[2]/div[2]/div[2]/div/div/div/ul/li[17]",
+    "description": "role=menuitem"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Deutschland / Germany\"]",
+    "description": "text=\"Deutschland / Germany\", href=https://www.yves-rocher.de/"
+  },
+  {
+    "category": "ARIA:Menuitem",
+    "tag": "li",
+    "xpath": "/html/body/div[1]/footer/div[2]/div[2]/div[2]/div/div/div/ul/li[18]",
+    "description": "role=menuitem"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Finland / Suomi\"]",
+    "description": "text=\"Finland / Suomi\", href=https://www.yves-rocher.fi/"
+  },
+  {
+    "category": "ARIA:Menuitem",
+    "tag": "li",
+    "xpath": "/html/body/div[1]/footer/div[2]/div[2]/div[2]/div/div/div/ul/li[19]",
+    "description": "role=menuitem"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"France\"]",
+    "description": "text=\"France\", href=https://www.yves-rocher.fr/"
+  },
+  {
+    "category": "ARIA:Menuitem",
+    "tag": "li",
+    "xpath": "/html/body/div[1]/footer/div[2]/div[2]/div[2]/div/div/div/ul/li[20]",
+    "description": "role=menuitem"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"France DOM-TOM\"]",
+    "description": "text=\"France DOM-TOM\", href=https://www.yves-rocher.gp/"
+  },
+  {
+    "category": "ARIA:Menuitem",
+    "tag": "li",
+    "xpath": "/html/body/div[1]/footer/div[2]/div[2]/div[2]/div/div/div/ul/li[21]",
+    "description": "role=menuitem"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Greece / Ελλάδα\"]",
+    "description": "text=\"Greece / Ελλάδα\", href=https://www.directsales.yves-rocher.gr/"
+  },
+  {
+    "category": "ARIA:Menuitem",
+    "tag": "li",
+    "xpath": "/html/body/div[1]/footer/div[2]/div[2]/div[2]/div/div/div/ul/li[22]",
+    "description": "role=menuitem"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Hongria / Magyarország\"]",
+    "description": "text=\"Hongria / Magyarország\", href=https://yves-rocher.hu/"
+  },
+  {
+    "category": "ARIA:Menuitem",
+    "tag": "li",
+    "xpath": "/html/body/div[1]/footer/div[2]/div[2]/div[2]/div/div/div/ul/li[23]",
+    "description": "role=menuitem"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Italy / Italia\"]",
+    "description": "text=\"Italy / Italia\", href=https://www.yves-rocher.it/"
+  },
+  {
+    "category": "ARIA:Menuitem",
+    "tag": "li",
+    "xpath": "/html/body/div[1]/footer/div[2]/div[2]/div[2]/div/div/div/ul/li[24]",
+    "description": "role=menuitem"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Jordan / الأردن\"]",
+    "description": "text=\"Jordan / الأردن\", href=https://www.yvesrocher.jo/en"
+  },
+  {
+    "category": "ARIA:Menuitem",
+    "tag": "li",
+    "xpath": "/html/body/div[1]/footer/div[2]/div[2]/div[2]/div/div/div/ul/li[25]",
+    "description": "role=menuitem"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Luxembourg\"]",
+    "description": "text=\"Luxembourg\", href=https://www.yves-rocher.be/"
+  },
+  {
+    "category": "ARIA:Menuitem",
+    "tag": "li",
+    "xpath": "/html/body/div[1]/footer/div[2]/div[2]/div[2]/div/div/div/ul/li[26]",
+    "description": "role=menuitem"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Macedonia / Македонија\"]",
+    "description": "text=\"Macedonia / Македонија\", href=https://yves-rocher.mk/"
+  },
+  {
+    "category": "ARIA:Menuitem",
+    "tag": "li",
+    "xpath": "/html/body/div[1]/footer/div[2]/div[2]/div[2]/div/div/div/ul/li[27]",
+    "description": "role=menuitem"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Nederland\"]",
+    "description": "text=\"Nederland\", href=https://www.yves-rocher.nl/"
+  },
+  {
+    "category": "ARIA:Menuitem",
+    "tag": "li",
+    "xpath": "/html/body/div[1]/footer/div[2]/div[2]/div[2]/div/div/div/ul/li[28]",
+    "description": "role=menuitem"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Norway / Norge\"]",
+    "description": "text=\"Norway / Norge\", href=https://www.yves-rocher.no/"
+  },
+  {
+    "category": "ARIA:Menuitem",
+    "tag": "li",
+    "xpath": "/html/body/div[1]/footer/div[2]/div[2]/div[2]/div/div/div/ul/li[29]",
+    "description": "role=menuitem"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Polska\"]",
+    "description": "text=\"Polska\", href=https://www.yves-rocher.pl/"
+  },
+  {
+    "category": "ARIA:Menuitem",
+    "tag": "li",
+    "xpath": "/html/body/div[1]/footer/div[2]/div[2]/div[2]/div/div/div/ul/li[30]",
+    "description": "role=menuitem"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Portugal\"]",
+    "description": "text=\"Portugal\", href=https://www.yves-rocher.pt/"
+  },
+  {
+    "category": "ARIA:Menuitem",
+    "tag": "li",
+    "xpath": "/html/body/div[1]/footer/div[2]/div[2]/div[2]/div/div/div/ul/li[31]",
+    "description": "role=menuitem"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Romania / România\"]",
+    "description": "text=\"Romania / România\", href=https://www.yves-rocher.ro/"
+  },
+  {
+    "category": "ARIA:Menuitem",
+    "tag": "li",
+    "xpath": "/html/body/div[1]/footer/div[2]/div[2]/div[2]/div/div/div/ul/li[32]",
+    "description": "role=menuitem"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Russia / Россия\"]",
+    "description": "text=\"Russia / Россия\", href=https://www.yves-rocher.ru/"
+  },
+  {
+    "category": "ARIA:Menuitem",
+    "tag": "li",
+    "xpath": "/html/body/div[1]/footer/div[2]/div[2]/div[2]/div/div/div/ul/li[33]",
+    "description": "role=menuitem"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Schweiz / Svizzera\"]",
+    "description": "text=\"Schweiz / Svizzera\", href=https://www.yves-rocher.ch/"
+  },
+  {
+    "category": "ARIA:Menuitem",
+    "tag": "li",
+    "xpath": "/html/body/div[1]/footer/div[2]/div[2]/div[2]/div/div/div/ul/li[34]",
+    "description": "role=menuitem"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Slovakia / Slovaška\"]",
+    "description": "text=\"Slovakia / Slovaška\", href=https://yves-rocher.sk/"
+  },
+  {
+    "category": "ARIA:Menuitem",
+    "tag": "li",
+    "xpath": "/html/body/div[1]/footer/div[2]/div[2]/div[2]/div/div/div/ul/li[35]",
+    "description": "role=menuitem"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Slovenia / Slovenija\"]",
+    "description": "text=\"Slovenia / Slovenija\", href=https://yves-rocher.si/"
+  },
+  {
+    "category": "ARIA:Menuitem",
+    "tag": "li",
+    "xpath": "/html/body/div[1]/footer/div[2]/div[2]/div[2]/div/div/div/ul/li[36]",
+    "description": "role=menuitem"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Spain / España\"]",
+    "description": "text=\"Spain / España\", href=https://www.yves-rocher.es/"
+  },
+  {
+    "category": "ARIA:Menuitem",
+    "tag": "li",
+    "xpath": "/html/body/div[1]/footer/div[2]/div[2]/div[2]/div/div/div/ul/li[37]",
+    "description": "role=menuitem"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Srbija / Serbia\"]",
+    "description": "text=\"Srbija / Serbia\", href=https://www.yves-rocher.com/"
+  },
+  {
+    "category": "ARIA:Menuitem",
+    "tag": "li",
+    "xpath": "/html/body/div[1]/footer/div[2]/div[2]/div[2]/div/div/div/ul/li[38]",
+    "description": "role=menuitem"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Sweden / Sverige\"]",
+    "description": "text=\"Sweden / Sverige\", href=https://www.yves-rocher.se/"
+  },
+  {
+    "category": "ARIA:Menuitem",
+    "tag": "li",
+    "xpath": "/html/body/div[1]/footer/div[2]/div[2]/div[2]/div/div/div/ul/li[39]",
+    "description": "role=menuitem"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Ukraine / Україна\"]",
+    "description": "text=\"Ukraine / Україна\", href=https://www.yves-rocher.ua/ru/"
+  },
+  {
+    "category": "ARIA:Menuitem",
+    "tag": "li",
+    "xpath": "/html/body/div[1]/footer/div[2]/div[2]/div[2]/div/div/div/ul/li[40]",
+    "description": "role=menuitem"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"United Kingdom\"]",
+    "description": "text=\"United Kingdom\", href=https://groupe-rocher.com/en"
+  },
+  {
+    "category": "ARIA:Menuitem",
+    "tag": "li",
+    "xpath": "/html/body/div[1]/footer/div[2]/div[2]/div[2]/div/div/div/ul/li[41]",
+    "description": "role=menuitem"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Saudi Arabia / المملكة العربية السعودية\"]",
+    "description": "text=\"Saudi Arabia / المملكة العربية السعودية\", href=https://www.yves-rocher.com/"
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//*[@id=\"label_modal_dd1uo4dl24\"]",
+    "description": "id=label_modal_dd1uo4dl24"
+  },
+  {
+    "category": "Button",
+    "tag": "button",
+    "xpath": "/html/body/div[1]/div[15]/div/button",
+    "description": "text=\"Închideți\""
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//*[@id=\"label_modal_a40c27aiql\"]",
+    "description": "id=label_modal_a40c27aiql"
+  },
+  {
+    "category": "Button",
+    "tag": "button",
+    "xpath": "/html/body/div[1]/div[16]/div/button",
+    "description": "text=\"Închideți\""
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[normalize-space()=\"Vizualizați lista de dorințe.\"]",
+    "description": "text=\"Vizualizați lista de dorințe.\", href=/my-personal-space/my-wishlist"
+  },
+  {
+    "category": "Button",
+    "tag": "button",
+    "xpath": "//button[normalize-space()=\"Masquer ce message\"]",
+    "description": "text=\"Masquer ce message\""
+  },
+  {
+    "category": "ARIA:Dialog",
+    "tag": "div",
+    "xpath": "//div[@aria-label=\"Centrul de management al cookies\"]",
+    "description": "label=\"Centrul de management al cookies\", role=dialog"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[4]/div[2]/div/div[1]/div/img",
+    "description": "src=https://cdn.cookielaw.org/logos/58e6dbfd-f996-427d-afc2-82a2"
+  },
+  {
+    "category": "Button",
+    "tag": "button",
+    "xpath": "//*[@id=\"close-pc-btn-handler\"]",
+    "description": "id=close-pc-btn-handler, label=\"Închideți centrul de preferințe\""
+  },
+  {
+    "category": "Button",
+    "tag": "button",
+    "xpath": "//*[@id=\"accept-recommended-btn-handler\"]",
+    "description": "id=accept-recommended-btn-handler, text=\"Permiteți toate\""
+  },
+  {
+    "category": "Button",
+    "tag": "button",
+    "xpath": "/html/body/div[4]/div[2]/div/div[2]/section/div[1]/button",
+    "description": "(no attributes)"
+  },
+  {
+    "category": "Button",
+    "tag": "button",
+    "xpath": "//button[@aria-label=\"Cookie-urile strict necesare - Butonul Detalii cookie deschide meniul cu lista de cookie-uri\"]",
+    "description": "label=\"Cookie-urile strict necesare - Butonul Detalii cookie deschide meniul cu lista de cookie-uri\", text=\"Detalii despre cookie-uri\""
+  },
+  {
+    "category": "Button",
+    "tag": "button",
+    "xpath": "/html/body/div[4]/div[2]/div/div[2]/section/div[2]/button",
+    "description": "(no attributes)"
+  },
+  {
+    "category": "Checkbox",
+    "tag": "input",
+    "xpath": "//*[@id=\"ot-group-id-C0002\"]",
+    "description": "type=checkbox, id=ot-group-id-C0002, name=ot-group-id-C0002"
+  },
+  {
+    "category": "Label",
+    "tag": "label",
+    "xpath": "//label[normalize-space()=\"Cookie-uri de performanță\"]",
+    "description": "text=\"Cookie-uri de performanță\""
+  },
+  {
+    "category": "Button",
+    "tag": "button",
+    "xpath": "//button[@aria-label=\"Cookie-uri de performanță - Butonul Detalii cookie deschide meniul cu lista de cookie-uri\"]",
+    "description": "label=\"Cookie-uri de performanță - Butonul Detalii cookie deschide meniul cu lista de cookie-uri\", text=\"Detalii despre cookie-uri\""
+  },
+  {
+    "category": "Button",
+    "tag": "button",
+    "xpath": "/html/body/div[4]/div[2]/div/div[2]/section/div[3]/button",
+    "description": "(no attributes)"
+  },
+  {
+    "category": "Checkbox",
+    "tag": "input",
+    "xpath": "//*[@id=\"ot-group-id-C0004\"]",
+    "description": "type=checkbox, id=ot-group-id-C0004, name=ot-group-id-C0004"
+  },
+  {
+    "category": "Label",
+    "tag": "label",
+    "xpath": "//label[normalize-space()=\"Cookie-uri de direcționare\"]",
+    "description": "text=\"Cookie-uri de direcționare\""
+  },
+  {
+    "category": "Button",
+    "tag": "button",
+    "xpath": "//button[@aria-label=\"Cookie-uri de direcționare - Butonul Detalii cookie deschide meniul cu lista de cookie-uri\"]",
+    "description": "label=\"Cookie-uri de direcționare - Butonul Detalii cookie deschide meniul cu lista de cookie-uri\", text=\"Detalii despre cookie-uri\""
+  },
+  {
+    "category": "Button",
+    "tag": "button",
+    "xpath": "//button[@aria-label=\"Back\"]",
+    "description": "label=\"Back\", text=\"Back Button\""
+  },
+  {
+    "category": "Text Input",
+    "tag": "input",
+    "xpath": "//*[@id=\"vendor-search-handler\"]",
+    "description": "type=text, id=vendor-search-handler, name=vendor-search-handler, label=\"Căutare în lista de cookie-uri\""
+  },
+  {
+    "category": "Button",
+    "tag": "button",
+    "xpath": "//*[@id=\"filter-btn-handler\"]",
+    "description": "id=filter-btn-handler, label=\"Filtra Listă cookie\", text=\"Filter Icon\""
+  },
+  {
+    "category": "Button",
+    "tag": "button",
+    "xpath": "//*[@id=\"clear-filters-handler\"]",
+    "description": "id=clear-filters-handler, text=\"Clear\""
+  },
+  {
+    "category": "Checkbox",
+    "tag": "input",
+    "xpath": "//*[@id=\"chkbox-id\"]",
+    "description": "type=checkbox, id=chkbox-id"
+  },
+  {
+    "category": "Label",
+    "tag": "label",
+    "xpath": "/html/body/div[4]/div[2]/div/section/div/div[2]/section/div/div[2]/ul/li/div/label",
+    "description": "text=\"checkbox label\""
+  },
+  {
+    "category": "Button",
+    "tag": "button",
+    "xpath": "//*[@id=\"filter-apply-handler\"]",
+    "description": "id=filter-apply-handler, text=\"Apply\""
+  },
+  {
+    "category": "Button",
+    "tag": "button",
+    "xpath": "//*[@id=\"filter-cancel-handler\"]",
+    "description": "id=filter-cancel-handler, text=\"Cancel\""
+  },
+  {
+    "category": "Checkbox",
+    "tag": "input",
+    "xpath": "//*[@id=\"select-all-hosts-groups-handler\"]",
+    "description": "type=checkbox, id=select-all-hosts-groups-handler"
+  },
+  {
+    "category": "Label",
+    "tag": "label",
+    "xpath": "/html/body/div[4]/div[2]/div/section/section/div[1]/div/div[2]/div[1]/label",
+    "description": "text=\"checkbox label\""
+  },
+  {
+    "category": "Checkbox",
+    "tag": "input",
+    "xpath": "//*[@id=\"select-all-vendor-groups-handler\"]",
+    "description": "type=checkbox, id=select-all-vendor-groups-handler"
+  },
+  {
+    "category": "Label",
+    "tag": "label",
+    "xpath": "/html/body/div[4]/div[2]/div/section/section/div[1]/div/div[2]/div[2]/label",
+    "description": "text=\"checkbox label\""
+  },
+  {
+    "category": "Checkbox",
+    "tag": "input",
+    "xpath": "//*[@id=\"select-all-vendor-leg-handler\"]",
+    "description": "type=checkbox, id=select-all-vendor-leg-handler"
+  },
+  {
+    "category": "Label",
+    "tag": "label",
+    "xpath": "/html/body/div[4]/div[2]/div/section/section/div[1]/div/div[2]/div[3]/label",
+    "description": "text=\"checkbox label\""
+  },
+  {
+    "category": "Button",
+    "tag": "button",
+    "xpath": "//button[normalize-space()=\"Respingeți toate\"]",
+    "description": "text=\"Respingeți toate\""
+  },
+  {
+    "category": "Button",
+    "tag": "button",
+    "xpath": "//button[normalize-space()=\"Confirmă selecțiile mele\"]",
+    "description": "text=\"Confirmă selecțiile mele\""
+  },
+  {
+    "category": "Link",
+    "tag": "a",
+    "xpath": "//a[@aria-label=\"Powered by OneTrust Se deschide într-o fereastră nouă\"]",
+    "description": "label=\"Powered by OneTrust Se deschide într-o fereastră nouă\", href=https://www.onetrust.com/products/cookie-consent/"
+  },
+  {
+    "category": "Image",
+    "tag": "img",
+    "xpath": "/html/body/div[4]/div[2]/div/div[3]/div[2]/a/img",
+    "description": "src=https://cdn.cookielaw.org/logos/static/powered_by_logo.svg"
+  },
+  {
+    "category": "Button",
+    "tag": "button",
+    "xpath": "//button[@aria-label=\"Economisiți timp, cauta vorbind!\"]",
+    "description": "label=\"Economisiți timp, cauta vorbind!\", text=\"Economisiți timp, cauta vorbind!\""
+  },
+  {
+    "category": "Search Input",
+    "tag": "input",
+    "xpath": "/html/body/div[5]/div/div/div/div[1]/div[1]/div/div/div[1]/div/div[2]/div/div[2]/div/div/input",
+    "description": "type=search"
+  },
+  {
+    "category": "ARIA:Dialog",
+    "tag": "div",
+    "xpath": "//*[@id=\"una42-filter\"]",
+    "description": "id=una42-filter, role=dialog"
+  },
+  {
+    "category": "Button",
+    "tag": "button",
+    "xpath": "//button[normalize-space()=\"Vezi 0 produs\"]",
+    "description": "text=\"Vezi 0 produs\""
+  },
+  {
+    "category": "Div",
+    "tag": "div",
+    "xpath": "/html/body/div[5]/div/div/div/div[2]",
+    "description": "(no attributes)"
+  }
+]
